@@ -1,0 +1,4 @@
+assets/gen/
+assets/raw/
+__pycache__/
+.DS_Store
