@@ -21,7 +21,7 @@ nav button{flex:1;border:0;border-radius:16px 16px 0 0;padding:10px 2px;font:inh
 nav button.on{background:#fff3f8;color:var(--pink)}
 nav button.lock{opacity:.7}
 main{max-width:1000px;margin:0 auto;padding:14px}
-section{display:none}section.on{display:block}#game{position:relative}#snd{position:absolute;top:10px;right:12px;width:46px;height:46px;border-radius:50%;border:3px solid #fff;background:rgba(255,255,255,.85);font-size:22px;cursor:pointer;box-shadow:0 3px 0 #f3a9c8;z-index:2}
+section{display:none}section.on{display:block}.hbtn{margin-left:auto;display:flex;gap:6px}.hbtn button{width:38px;height:38px;border-radius:50%;border:3px solid #fff;background:rgba(255,255,255,.9);font-size:18px;line-height:1;cursor:pointer;box-shadow:0 2px 0 #ff6fae;padding:0}
 .card{background:#fff;border-radius:24px;border:3px dashed #ffb6d3;box-shadow:0 0 0 5px #fff,0 6px 0 5px #ffd3e5;padding:14px;margin:6px 4px 18px}
 .dressCard{max-width:560px;margin:4px auto 14px}
 .stage{position:relative;border-radius:20px;overflow:hidden}
@@ -106,7 +106,7 @@ footer{text-align:center;font-size:14px;color:#e0609a;padding:10px 0 26px}
 <body>
 <div id="loading">갸루 옷장 여는 중… ♡</div>
 <header>
- <div class="logo">GAL♡STEP <small>나만의 갸루</small></div>
+ <div class="logo">GAL♡STEP <small>나만의 갸루</small><span class="hbtn"><button id="home" aria-label="홈으로">🏠</button><button id="snd" aria-label="소리 켜고 끄기">🔊</button></span></div>
  <nav>
   <button data-s="dress" class="on">👗 꾸미기</button>
   <button data-s="manner">💅 포즈</button>
@@ -153,8 +153,7 @@ footer{text-align:center;font-size:14px;color:#e0609a;padding:10px 0 26px}
 
  <section id="game">
   <canvas id="gcv"></canvas>
-  <button id="snd" aria-label="소리 켜고 끄기">🔊</button>
-  <button id="jump">JUMP <span>♡</span></button>
+   <button id="jump">JUMP <span>♡</span></button>
   <div class="hint">길게=멀리 · 짧게=조금 · 공중에서 한 번 더=이단 점프! <span class="kb">(스페이스바도 돼요)</span></div>
  </section>
 </main>
@@ -744,16 +743,19 @@ function bgmTick(){const c=SND.ctx;if(!c||!SND.bgmOn)return;const spb=60/88/2;
 function bgm(on){if(on&&(!SND.on||!actx()))return;SND.bgmOn=on;clearInterval(SND.timer);
  if(on){SND.bgmT=Math.max(SND.bgmT,SND.ctx.currentTime+.05);SND.timer=setInterval(bgmTick,90);bgmTick()}}
 function setSnd(on){SND.on=on;LS.set('snd',on);$('#snd').textContent=on?'🔊':'🔇';if(SND.ctx)SND.master.gain.value=on?1:0;
- if(on&&cur==='game'&&!(G&&G.player.panic))bgm(true);if(!on)bgm(false)}
+ if(on&&!(cur==='game'&&G&&(G.player.panic||G.state==='over')))bgm(true);if(!on)bgm(false)}
 /* ================= 화면 전환 / 시작 ================= */
 let cur='dress';
 function updateLocks(){$$('nav button').forEach(b=>{const l=!isDone&&b.dataset.s!=='dress';b.classList.toggle('lock',l);b.textContent=b.textContent.replace(' 🔒','')+(l?' 🔒':'')})}
 function show(s){
  if(s!=='dress'&&!isDone){toast('먼저 나만의 갸루를 완성해줘! ✨');return}
  document.body.classList.toggle('gameMode',s==='game');cur=s;$$('section').forEach(x=>x.classList.toggle('on',x.id===s));$$('nav button').forEach(b=>b.classList.toggle('on',b.dataset.s===s));
- if(s==='manner')buildManner();if(s==='rank')buildRank();if(s!=='dress'&&popSide)closePop();if(s==='game')newGame();else bgm(false);window.scrollTo(0,0);
+ if(s==='manner')buildManner();if(s==='rank')buildRank();if(s!=='dress'&&popSide)closePop();if(s==='game')newGame();if(SND.ctx&&SND.on&&!SND.bgmOn)bgm(true);window.scrollTo(0,0);
 }
 $$('nav button').forEach(b=>b.onclick=()=>show(b.dataset.s));
+$('#home').onclick=()=>show('dress');
+// 어느 화면이든 처음 누르면 잔잔한 음악 시작 (게임에서 떨어진 뒤엔 다시 시작할 때까지 쉼)
+document.addEventListener('pointerdown',()=>{if(!SND.on||SND.bgmOn)return;if(cur==='game'&&G&&(G.state==='over'||G.player.panic))return;bgm(true)});
 $('#snd').onclick=e=>{e.stopPropagation();actx();setSnd(!SND.on)};$('#snd').addEventListener('pointerdown',e=>e.stopPropagation());$('#snd').textContent=SND.on?'🔊':'🔇';
 let last=performance.now(),T=0;
 function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;T+=dt;
