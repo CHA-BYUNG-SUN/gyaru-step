@@ -372,7 +372,7 @@ function buildManner(){
  const n=dayNum(),L=LESSONS[n%LESSONS.length];
  const d=new Date();
  $('#dayTag').textContent=`${d.getMonth()+1}월 ${d.getDate()}일 · 오늘의 포즈`;
- $('#poseImg').style.backgroundImage=`url(assets/poses/${L.p}.webp)`;
+ {const im=new Image();im.onload=()=>$('#poseImg').style.backgroundImage=`url(${im.src})`;im.onerror=()=>$('#poseImg').style.backgroundImage='url(assets/poses/gpeace.webp)';im.src=`assets/poses/${L.p}.webp`}
  $('#lt').textContent=L.t;$('#ls').textContent=L.sub;
  $('#steps').innerHTML=L.s.map((s,i)=>`<li><span>${i+1}</span>${s}</li>`).join('');
  let k=0;clearInterval(stepT);const hi=()=>{$$('#steps li').forEach((li,i)=>li.classList.toggle('on',i===k%3));k++};hi();stepT=setInterval(hi,1600);
