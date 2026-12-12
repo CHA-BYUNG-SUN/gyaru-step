@@ -3,14 +3,17 @@ import json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 os.chdir(os.path.join(os.path.dirname(__file__), '..'))
 items = json.load(open('scripts/items.json'))
-cats = sys.argv[1:]
+args = sys.argv[1:]
+J = '--jump' in args  # 옆모습 점프 자세 버전
+cats = [a for a in args if a != '--jump']
 todo = []
 for r in items:
     if cats and r['cat'] not in cats: continue
-    out = f"assets/gen/{r['cat']}/{r['id']}.png"
+    if J and r['cat'] not in ('outfit', 'hair', 'hat', 'shoes'): continue
+    out = f"assets/gen/{'j_' if J else ''}{r['cat']}/{r['id']}.png"
     os.makedirs(os.path.dirname(out), exist_ok=True)
     if os.path.exists(out): continue
-    ref = 'assets/raw/mannequin.png' if r['ref'] == 'mannequin' else 'assets/raw/base.png'
+    ref = f"assets/raw/{'j' if J else ''}{'mannequin' if r['ref'] == 'mannequin' else 'base'}.png"
     todo.append((out, r['prompt'], ref))
 def run(t):
     out, p, ref = t
