@@ -67,7 +67,12 @@ cap = g.copy(); cap[(590 if J else 620):] = False   # 머리 쪽 초록 = 모자
 clothes = g & ~cap
 M[clothes] = [255, 226, 210]
 alpha &= ~cap
+# 모자 테두리 선 지우기: 모자 주변 띠 안의 어두운 선/초록 기운 픽셀 제거 (피부는 남김)
+band = nd.binary_dilation(cap, iterations=10) & ~cap
+dark = (M.min(2) < 200) | (np.abs(M[..., 1].astype(int) - M[..., 0]) > 30)
+skinish = (M[..., 0] > 215) & (M[..., 1] > 165) & (M[..., 2] > 140) & (M[..., 0].astype(int) - M[..., 2] > 22) & (M.min(2) < 236)
 alpha = nd.binary_fill_holes(alpha) & ~cap
+alpha &= ~(band & ~skinish)
 base = np.dstack([M, alpha * 255]).astype('uint8')
 im = Image.fromarray(base).resize((512, 768), Image.LANCZOS)
 os.makedirs('assets/layers', exist_ok=True); im.save(f'assets/layers/{P and "j_"}body.webp', quality=88, method=6)

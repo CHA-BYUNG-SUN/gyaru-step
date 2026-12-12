@@ -25,7 +25,7 @@ section{display:none}section.on{display:block}
 .card{background:#fff;border-radius:24px;border:3px dashed #ffb6d3;box-shadow:0 0 0 5px #fff,0 6px 0 5px #ffd3e5;padding:14px;margin:6px 4px 18px}
 .dressCard{max-width:560px;margin:4px auto 14px}
 .stage{position:relative;border-radius:20px;overflow:hidden}
-#pv{width:100%;height:min(calc(100svh - 300px),128vw,640px);min-height:380px;display:block;border-radius:20px}
+#pv{width:100%;height:min(calc(100svh - 340px),128vw,640px);min-height:330px;display:block;border-radius:20px}
 .side{position:absolute;top:44px;bottom:8px;display:flex;flex-direction:column;justify-content:center;gap:6px;z-index:2}
 .side.l{left:6px}.side.r{right:6px}
 .side{transition:opacity .2s,transform .2s}
@@ -70,21 +70,20 @@ section{display:none}section.on{display:block}
 .sw{width:42px;height:42px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #ffc9de;margin:8px 0}
 .none{width:78px;height:78px;display:grid;place-items:center;font-size:30px;color:#ffb6d3}
 h2{margin:0 0 8px;font-size:21px;color:var(--pink);font-weight:400}
-.poseWrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:16px;align-items:center}
-@media (max-width:640px){.poseWrap{grid-template-columns:minmax(0,1fr)}}
-.poseImg{width:100%;aspect-ratio:2/3;border-radius:20px;background:#fff3f8 center/contain no-repeat;animation:bob 2.2s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-6px) rotate(-1.5deg)}}
-.day{display:inline-block;background:var(--gold);color:#8a5200;border-radius:999px;padding:3px 12px;font-size:14px}
-.lessonTitle{font-size:30px;margin:8px 0 4px;color:var(--pink);line-height:1.15}
-.lessonSub{font-size:16px;color:#a0577a;margin-bottom:10px}
-.steps{list-style:none;padding:0;margin:0;display:grid;gap:8px}
-.steps li{display:flex;gap:10px;align-items:center;background:#fff6fa;border-radius:16px;padding:10px 12px;font-size:17px;border:2px solid #ffe3ee;transition:.3s}
-.steps li span{flex:none;width:30px;height:30px;border-radius:50%;background:#ffc9de;color:#fff;display:grid;place-items:center}
-.steps li.on{border-color:var(--pink);background:#ffe6f1}.steps li.on span{background:var(--pink)}
-.mind{background:linear-gradient(90deg,#fff6d9,#ffe6f1);border-radius:18px;padding:12px 14px;font-size:17px;line-height:1.55}
-.mind b{color:var(--pink);font-weight:400;font-size:19px;display:block;margin-bottom:2px}
-.word{display:flex;gap:10px;align-items:center;background:#f6efff;border-radius:18px;padding:10px 14px;margin-top:10px;font-size:16px}
-.word b{font-size:21px;color:#9a5ce0;font-weight:400}
+.poseCard{max-width:620px;margin:4px auto}
+.poseTop{display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);gap:12px;align-items:start}
+.poseImg{width:100%;aspect-ratio:2/3;max-height:34svh;border-radius:18px;background:#fff3f8 center/contain no-repeat;animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px) rotate(-1.5deg)}}
+.day{display:inline-block;background:var(--gold);color:#8a5200;border-radius:999px;padding:2px 10px;font-size:12px}
+.lessonTitle{font-size:24px;margin:6px 0 2px;color:var(--pink);line-height:1.15}
+.lessonSub{font-size:14px;color:#a0577a;margin-bottom:8px}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:5px}
+.steps li{display:flex;gap:7px;align-items:center;background:#fff6fa;border-radius:12px;padding:6px 8px;font-size:14px;border:2px solid #ffe3ee;line-height:1.25}
+.steps li span{flex:none;width:22px;height:22px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font-size:13px}
+.mind{background:linear-gradient(90deg,#fff6d9,#ffe6f1);border-radius:16px;padding:10px 12px;font-size:15px;line-height:1.5;margin-top:10px}
+.mind b{color:var(--pink);font-weight:400;font-size:16px;display:block}
+.word{display:flex;gap:8px;align-items:center;background:#f6efff;border-radius:16px;padding:8px 12px;margin-top:8px;font-size:14px}
+.word b{font-size:18px;color:#9a5ce0;font-weight:400}
 .stamps{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
 .stamp{width:42px;height:50px;border-radius:12px;background:#fff6fa;border:2px dashed #ffc9de;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;color:#e0609a}
 .stamp.got{background:#ff8cc0;color:#fff;border:2px solid #ff8cc0}
@@ -95,7 +94,7 @@ h2{margin:0 0 8px;font-size:21px;color:var(--pink);font-weight:400}
 #jump.hold{transform:translateY(5px) scale(.96);box-shadow:0 2px 0 #d94c8a,0 0 0 4px #ffd36b,0 0 30px #ffd36b}
 .hint{text-align:center;color:#e0609a;font-size:14px;margin-top:6px}
 body.gameMode main{padding:8px 10px calc(10px + env(safe-area-inset-bottom))}
-body.gameMode footer{display:none}
+footer{display:none}
 @media (pointer:coarse){.hint .kb{display:none}}
 footer{text-align:center;font-size:14px;color:#e0609a;padding:10px 0 26px}
 #toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(80px);background:#ff6fae;color:#fff;padding:12px 20px;border-radius:999px;transition:.3s;z-index:20;opacity:0;white-space:nowrap;border:3px solid #fff;box-shadow:0 4px 0 #e0508f}
@@ -130,27 +129,15 @@ footer{text-align:center;font-size:14px;color:#e0609a;padding:10px 0 26px}
  </section>
 
  <section id="manner">
-  <div class="card">
-   <div class="poseWrap">
+  <div class="card poseCard">
+   <div class="poseTop">
     <div class="poseImg" id="poseImg"></div>
-    <div>
-     <span class="day" id="dayTag"></span>
-     <div class="lessonTitle" id="lt"></div>
-     <div class="lessonSub" id="ls"></div>
-     <ol class="steps" id="steps"></ol>
-    </div>
+    <div><span class="day" id="dayTag"></span><div class="lessonTitle" id="lt"></div><div class="lessonSub" id="ls"></div>
+     <ol class="steps" id="steps"></ol></div>
    </div>
-  </div>
-  <div class="card">
-   <div class="mind"><b>💖 오늘의 갸루 애티튜드</b><span id="la"></span></div>
-   <div class="word"><span style="font-size:26px">💬</span><div>오늘의 갸루어<br><b id="lw"></b> <span id="lwm"></span></div></div>
-  </div>
-  <div class="card">
-   <h2>✨ 오늘의 미션</h2>
-   <div id="lm" style="font-size:18px;margin-bottom:12px"></div>
-   <button class="btn gold" id="mdone">따라 했어요! 스티커 받기</button>
-   <div class="stamps" id="stamps"></div>
-   <p style="font-size:14px;margin:10px 0 0;color:#e0609a">내일은 새로운 포즈가 열려요! (모두 <span id="ltot"></span>가지)</p>
+   <div class="mind"><b>💖 갸루 애티튜드</b><span id="la"></span></div>
+   <div class="word"><span style="font-size:22px">💬</span><div>오늘의 갸루어 <b id="lw"></b> <span id="lwm"></span></div></div>
+   <button class="btn sub" id="nextPose" style="width:100%;margin-top:10px">🎲 다른 포즈 배우기</button>
   </div>
  </section>
 
@@ -160,6 +147,7 @@ footer{text-align:center;font-size:14px;color:#e0609a;padding:10px 0 26px}
    <p style="margin:0 0 12px;font-size:14px;color:#c07a9a">이름마다 가장 높은 점수로 줄을 세워요. (이 폰에서 한 기록)</p>
    <div id="rankList"></div>
    <button class="btn gold" id="goGame" style="width:100%;margin-top:6px">🎮 도전하러 가기</button>
+   <p style="text-align:center;font-size:13px;color:#e0609a;margin:14px 0 0">만든이: 꼬순이와 아순이 ♡</p>
   </div>
  </section>
 
@@ -359,47 +347,71 @@ $('#done').onclick=()=>{isDone=true;LS.set('done',true);updateLocks();toast(`✨
 
 /* ================= 오늘의 포즈·애티튜드 ================= */
 const LESSONS=[
- {p:'gpeace',t:'갸루 피스',sub:'사진 찍을 땐 망설이지 말기!',s:['두 손으로 V를 만들어요','손을 볼 옆에 살짝 붙여요','고개를 살짝 갸웃, 활짝 웃어요'],a:'카메라 앞에서 쭈뼛쭈뼛하지 않기! 갸루는 "나 오늘 카와이"라는 마음으로 당당하게 찍어요.',w:['피스 (ピース)','= 브이! 사진 단골 포즈'],m:'가족이랑 갸루 피스로 사진 한 장 찍기'},
- {p:'hips',t:'모델 포즈',sub:'어깨 펴고 당당하게!',s:['양손을 허리에 올려요','어깨를 쫙 펴고 턱은 살짝 들어요','고개를 살짝 기울이고 미소!'],a:'갸루의 기본은 자세! 구부정하지 말고 어깨를 펴면 자신감이 저절로 생겨요.',w:['키메 (キメ)','= 딱! 멋지게 포즈 잡기'],m:'오늘 하루 어깨 펴고 걷기'},
- {p:'heart',t:'양손 하트',sub:'좋아하는 마음은 표현하기',s:['두 손을 동그랗게 모아요','가슴 앞에서 하트 모양 만들기','입을 크게 벌려 "럽~!"'],a:'좋아하는 사람에게 "좋아해, 고마워"를 아끼지 않는 게 갸루 스타일이에요.',w:['다이스키 (大好き)','= 완전 좋아해!'],m:'가족에게 손하트 보내며 "좋아해!" 말하기'},
- {p:'cat',t:'냥냥 포즈',sub:'장난스러운 텐션도 매력!',s:['손을 살짝 말아 고양이 손','턱 앞으로 쏙 올려요','입은 ω 모양, "냥~"'],a:'분위기가 가라앉으면 먼저 장난스럽게 웃겨 주는 것도 갸루의 센스예요.',w:['니코니코 (ニコニコ)','= 방긋방긋'],m:'냥냥 포즈로 가족 웃게 만들기'},
- {p:'winkpeace',t:'윙크 브이',sub:'한쪽 눈 찡긋 연습!',s:['한 손으로 V를 만들어요','V를 눈 옆에 옆으로 대요','한쪽 눈을 찡긋! 입은 활짝'],a:'윙크가 안 돼도 괜찮아요! 못해도 웃으면서 계속 해보는 게 진짜 갸루 마인드.',w:['파치 (パチッ)','= 찡긋! 윙크 소리'],m:'거울 보고 윙크 10번 연습하기'},
- {p:'cheeks',t:'꺄~ 볼 감싸기',sub:'칭찬받으면 기뻐하기',s:['두 손으로 볼을 살짝 감싸요','눈을 웃는 모양으로 감아요','"꺄~ 고마워!" 하고 말해요'],a:'칭찬을 받으면 "아니야~" 대신 "고마워! 기뻐!"라고 기쁘게 받아요. 칭찬한 사람도 행복해져요.',w:['우레삐 (うれぴ)','= 기뻐! 를 귀엽게'],m:'칭찬받으면 "고마워!"로 대답하기'},
- {p:'kiss',t:'손키스 인사',sub:'인사를 사랑스럽게',s:['한 손을 입 가까이 대요','한쪽 눈을 찡긋','손을 앞으로 쭉! "바이바이~"'],a:'헤어질 때도 밝게! 마지막 인사가 예쁘면 다음 만남이 더 기다려져요.',w:['마타네 (またね)','= 또 만나~'],m:'헤어질 때 밝게 "또 만나!" 인사하기'},
- {p:'banzai',t:'텐아게 만세',sub:'기쁜 일은 온몸으로!',s:['두 팔을 위로 쭉 올려요','손바닥을 활짝 펴요','"텐아게~!" 하고 외쳐요'],a:'친구에게 좋은 일이 생기면 내 일처럼 같이 기뻐해 줘요. 기쁨은 나누면 두 배!',w:['텐아게 (テンアゲ)','= 텐션 최고로 업!'],m:'오늘 좋았던 일 하나 말하며 만세하기'},
- {p:'under',t:'턱 피스',sub:'셀카 각도의 비밀',s:['V를 옆으로 눕혀요','턱 바로 아래에 대요','눈을 크게 뜨고 살짝 위를 봐요'],a:'사진은 많이 찍어 봐야 나에게 맞는 각도를 찾아요. 남이랑 비교하지 말고 나만의 각도 찾기!',w:['키메가오 (キメ顔)','= 제일 자신 있는 얼굴'],m:'나만의 최고 각도 찾아보기'},
- {p:'hairflip',t:'머리 넘기기',sub:'실수해도 쿨하게',s:['한 손을 허리에 올려요','다른 손으로 옆머리를 휙~','눈을 감고 여유로운 미소'],a:'실수해도 괜찮아요. "고멘!" 하고 머리 한 번 넘기고 다시 하면 돼요. 쿨하게 털어 버리기!',w:['돈마이 (ドンマイ)','= 괜찮아, 신경 쓰지 마!'],m:'실수한 일 있으면 "돈마이!" 하고 다시 해보기'},
- {p:'fheart',t:'손가락 하트',sub:'고마운 사람에게 보내기',s:['엄지와 검지를 살짝 엇갈려요','볼 옆에서 하트를 만들어요','고마운 사람을 보며 찡긋'],a:'작은 도움에도 바로 "고마워!" 하는 게 갸루 예절이에요. 고마움은 바로바로!',w:['아자마루 (あざまる)','= 고마워~를 귀엽게'],m:'고마운 사람에게 손가락 하트 보내기'},
- {p:'chin',t:'턱 괴고 듣기',sub:'친구 얘기에 집중!',s:['양손 주먹을 턱 아래에','고개를 살짝 기울여요','"헐~ 진짜?" 리액션 하기'],a:'친구가 얘기할 때는 눈을 보고 끝까지 들어요. 리액션 잘하는 갸루가 인기 최고!',w:['마지? (マジ?)','= 진짜?!'],m:'친구 얘기를 끝까지 듣고 리액션 해주기'},
- {p:'bunny',t:'토끼 피스',sub:'처음 만난 친구에게 먼저 웃기',s:['양손으로 V를 만들어요','머리 위로 올려 토끼 귀처럼','깡총! 하고 밝게 웃어요'],a:'새 친구 앞에서 먼저 웃고 먼저 인사해요. 첫 웃음이 친구를 만드는 마법이에요.',w:['나카마 (なかま)','= 우리 편, 친구'],m:'평소 얘기 안 하던 친구에게 먼저 인사하기'},
- {p:'jazz',t:'반짝 손',sub:'리액션은 크게!',s:['두 팔을 옆으로 펴요','손바닥을 활짝, 반짝반짝 흔들어요','"야바~이!" 하고 외쳐요'],a:'놀라운 걸 보면 크게 반응해 줘요. 갸루의 큰 리액션은 모두를 신나게 해요.',w:['야바이 (ヤバい)','= 대박!'],m:'오늘 대박인 일에 반짝 손 리액션 하기'},
- {p:'shy',t:'수줍 포즈',sub:'내 마음 솔직하게',s:['두 손을 앞에 모아요','고개를 살짝 기울여요','작게 "헤헤" 웃어요'],a:'갸루도 부끄러울 때가 있어요! 내 기분을 숨기지 말고 솔직하게 말하는 것도 멋진 거예요.',w:['테레루 (照れる)','= 부끄러워~'],m:'오늘 내 기분을 가족에게 솔직하게 말하기'},
- {p:'stand',t:'원핸드 피스',sub:'기본 중의 기본!',s:['한 손은 자연스럽게 내려요','다른 손으로 볼 옆에 V','몸을 살짝 비스듬히!'],a:'인사는 텐션 높게! "좋은 아침~!" 한마디로 주변 기분까지 올라가요.',w:['아게 (アゲ)','= 기분 업↑'],m:'가족에게 먼저 밝게 아침 인사하기'},
- {p:'gpeace',t:'투샷 피스',sub:'친구를 돋보이게!',s:['친구 옆에 나란히 서요','둘이 같이 갸루 피스!','"하나 둘 셋, 카와이~!"'],a:'같이 찍을 땐 친구가 예쁘게 나왔는지도 챙겨요. 친구를 빛나게 해주는 갸루가 진짜 멋쟁이.',w:['즛토모 (ズッ友)','= 영원한 친구'],m:'친구나 가족과 투샷 찍고 서로 칭찬하기'},
- {p:'heart',t:'응원 하트',sub:'친구 응원하기',s:['양손 하트를 만들어요','하트를 친구 쪽으로 쭉!','"할 수 있어! 파이팅!"'],a:'친구가 긴장하면 응원해 줘요. 갸루는 서로의 최고 응원단이에요.',w:['간바레 (がんばれ)','= 힘내!'],m:'긴장한 사람에게 응원 한마디 하기'},
- {p:'banzai',t:'셀프 칭찬 만세',sub:'할 일 끝! 나 칭찬하기',s:['할 일을 먼저 끝내요','두 팔 번쩍! 만세','"나 최고!" 하고 외치기'],a:'숙제를 먼저 끝내면 노는 시간이 더 즐거워요. 할 일 끝낸 나를 꼭 칭찬해 줘요!',w:['사이코 (最高)','= 최고!'],m:'숙제 먼저 끝내고 셀프 만세하기'},
- {p:'cheeks',t:'거울 앞 셀프 칭찬',sub:'나를 제일 먼저 사랑하기',s:['거울 앞에 서요','볼을 감싸고 웃어요','"오늘도 카와이!" 3번 말하기'],a:'남이 뭐라 해도 나는 나라서 예뻐요. 자신감이 최고의 메이크업이에요.',w:['카와이 (かわいい)','= 귀여워!'],m:'거울 보고 "오늘도 카와이!" 3번 말하기'},
- {p:'jazz',t:'무대 인사',sub:'발표할 때 자신감 뿜뿜',s:['두 팔을 펴고 인사 준비','"안녕하세요!" 크게 말해요','손을 반짝이며 마무리!'],a:'발표나 공연 전에는 떨려도 괜찮아요. 크게 숨 쉬고 웃으며 시작하면 반은 성공!',w:['도키도키 (ドキドキ)','= 두근두근'],m:'가족 앞에서 1분 발표해 보기'},
+ {p:'gpeace',t:'갸루 피스',sub:'사진 찍을 땐 망설이지 말기!',s:['두 손으로 V를 만들어요','손을 볼 옆에 살짝 붙여요','고개 갸웃, 활짝 웃기'],a:'카메라 앞에서 쭈뼛쭈뼛하지 않기! "나 오늘 카와이"라는 마음으로 당당하게 찍어요.',w:['피스 (ピース)','브이! 사진 단골 포즈']},
+ {p:'hips',t:'모델 포즈',sub:'어깨 펴고 당당하게!',s:['양손을 허리에 올려요','어깨를 쫙, 턱은 살짝 위로','고개 기울이고 미소!'],a:'갸루의 기본은 자세! 어깨를 펴면 자신감이 저절로 생겨요.',w:['키메 (キメ)','딱! 멋지게 포즈 잡기']},
+ {p:'heart',t:'양손 하트',sub:'좋아하는 마음은 표현하기',s:['두 손을 동그랗게 모아요','가슴 앞에서 하트 만들기','입을 크게 "럽~!"'],a:'좋아하는 사람에게 "좋아해, 고마워"를 아끼지 않는 게 갸루 스타일.',w:['다이스키 (大好き)','완전 좋아해!']},
+ {p:'cat',t:'냥냥 포즈',sub:'장난스러운 텐션도 매력!',s:['손을 살짝 말아 고양이 손','턱 앞으로 쏙 올려요','입은 ω 모양, "냥~"'],a:'분위기가 가라앉으면 먼저 장난스럽게 웃겨 주는 것도 갸루의 센스.',w:['니코니코 (ニコニコ)','방긋방긋']},
+ {p:'winkpeace',t:'윙크 브이',sub:'한쪽 눈 찡긋 연습!',s:['한 손으로 V','V를 눈 옆에 옆으로 대요','한쪽 눈 찡긋! 입은 활짝'],a:'윙크가 안 돼도 괜찮아요! 웃으면서 계속 해보는 게 진짜 갸루 마인드.',w:['파치 (パチッ)','찡긋! 윙크 소리']},
+ {p:'cheeks',t:'꺄~ 볼 감싸기',sub:'칭찬받으면 기뻐하기',s:['두 손으로 볼을 감싸요','눈을 웃는 모양으로','"꺄~ 고마워!"'],a:'칭찬엔 "아니야~" 대신 "고마워! 기뻐!" 칭찬한 사람도 행복해져요.',w:['우레삐 (うれぴ)','기뻐!를 귀엽게']},
+ {p:'kiss',t:'손키스 인사',sub:'인사를 사랑스럽게',s:['한 손을 입 가까이','한쪽 눈 찡긋','손을 앞으로 쭉! "바이바이~"'],a:'헤어질 때도 밝게! 마지막 인사가 예쁘면 다음 만남이 기다려져요.',w:['마타네 (またね)','또 만나~']},
+ {p:'banzai',t:'텐아게 만세',sub:'기쁜 일은 온몸으로!',s:['두 팔을 위로 쭉','손바닥을 활짝','"텐아게~!" 외치기'],a:'친구에게 좋은 일이 생기면 내 일처럼 같이 기뻐해 줘요.',w:['텐아게 (テンアゲ)','텐션 최고로 업!']},
+ {p:'under',t:'턱 피스',sub:'셀카 각도의 비밀',s:['V를 옆으로 눕혀요','턱 바로 아래에 대요','눈 크게, 살짝 위를 봐요'],a:'남이랑 비교하지 말고 나에게 맞는 각도 찾기!',w:['키메가오 (キメ顔)','제일 자신 있는 얼굴']},
+ {p:'hairflip',t:'머리 넘기기',sub:'실수해도 쿨하게',s:['한 손은 허리에','다른 손으로 옆머리를 휙~','눈 감고 여유로운 미소'],a:'실수해도 "고멘!" 하고 머리 한 번 넘기고 다시 하면 돼요.',w:['돈마이 (ドンマイ)','괜찮아, 신경 쓰지 마!']},
+ {p:'fheart',t:'손가락 하트',sub:'고마운 사람에게 보내기',s:['엄지와 검지를 엇갈려요','볼 옆에서 하트','고마운 사람 보며 찡긋'],a:'작은 도움에도 바로 "고마워!" 고마움은 바로바로!',w:['아자마루 (あざまる)','고마워~를 귀엽게']},
+ {p:'chin',t:'턱 괴고 듣기',sub:'친구 얘기에 집중!',s:['양손 주먹을 턱 아래에','고개를 살짝 기울여요','"헐~ 진짜?" 리액션'],a:'친구가 얘기할 땐 눈을 보고 끝까지 들어요. 리액션 잘하는 갸루가 인기 최고!',w:['마지? (マジ?)','진짜?!']},
+ {p:'bunny',t:'토끼 피스',sub:'처음 만난 친구에게 먼저 웃기',s:['양손으로 V','머리 위로 토끼 귀처럼','깡총! 밝게 웃기'],a:'새 친구 앞에서 먼저 웃고 먼저 인사해요. 첫 웃음이 친구를 만드는 마법.',w:['나카마 (なかま)','우리 편, 친구']},
+ {p:'jazz',t:'반짝 손',sub:'리액션은 크게!',s:['두 팔을 옆으로','손바닥 활짝, 반짝반짝','"야바~이!"'],a:'놀라운 걸 보면 크게 반응해 줘요. 큰 리액션은 모두를 신나게 해요.',w:['야바이 (ヤバい)','대박!']},
+ {p:'shy',t:'수줍 포즈',sub:'내 마음 솔직하게',s:['두 손을 앞에 모아요','고개를 살짝 기울여요','작게 "헤헤"'],a:'갸루도 부끄러울 때가 있어요! 내 기분을 솔직하게 말하는 것도 멋진 거예요.',w:['테레루 (照れる)','부끄러워~']},
+ {p:'stand',t:'원핸드 피스',sub:'기본 중의 기본!',s:['한 손은 자연스럽게','다른 손으로 볼 옆 V','몸을 살짝 비스듬히'],a:'인사는 텐션 높게! "좋은 아침~!" 한마디로 주변 기분까지 올라가요.',w:['아게 (アゲ)','기분 업↑']},
+ {p:'gpeace',t:'투샷 피스',sub:'친구를 돋보이게!',s:['친구 옆에 나란히','둘이 같이 갸루 피스','"하나 둘 셋, 카와이~!"'],a:'같이 찍을 땐 친구가 예쁘게 나왔는지도 챙겨요.',w:['즛토모 (ズッ友)','영원한 친구']},
+ {p:'heart',t:'응원 하트',sub:'친구 응원하기',s:['양손 하트 만들기','하트를 친구 쪽으로 쭉','"할 수 있어! 파이팅!"'],a:'친구가 긴장하면 응원해 줘요. 갸루는 서로의 최고 응원단.',w:['간바레 (がんばれ)','힘내!']},
+ {p:'banzai',t:'셀프 칭찬 만세',sub:'할 일 끝! 나 칭찬하기',s:['할 일을 먼저 끝내요','두 팔 번쩍 만세','"나 최고!"'],a:'숙제를 먼저 끝내면 노는 시간이 더 즐거워요. 해낸 나를 꼭 칭찬해 줘요!',w:['사이코 (最高)','최고!']},
+ {p:'cheeks',t:'거울 앞 셀프 칭찬',sub:'나를 제일 먼저 사랑하기',s:['거울 앞에 서요','볼을 감싸고 웃어요','"오늘도 카와이!" 3번'],a:'남이 뭐라 해도 나는 나라서 예뻐요. 자신감이 최고의 메이크업.',w:['카와이 (かわいい)','귀여워!']},
+ {p:'jazz',t:'무대 인사',sub:'발표할 때 자신감 뿜뿜',s:['두 팔 펴고 준비','"안녕하세요!" 크게','손을 반짝이며 마무리'],a:'떨려도 괜찮아요. 크게 숨 쉬고 웃으며 시작하면 반은 성공!',w:['도키도키 (ドキドキ)','두근두근']},
+ {p:'hips',t:'런웨이 워킹',sub:'걸을 때도 갸루답게',s:['허리에 손, 시선은 앞','한 발씩 일자로 걸어요','끝에서 멈춰 찡긋!'],a:'걸음걸이에도 기분이 묻어나요. 고개 들고 걸으면 세상이 더 잘 보여요.',w:['랑웨이 (ランウェイ)','패션쇼 길']},
+ {p:'winkpeace',t:'굿모닝 윙크',sub:'아침 인사 먼저 하기',s:['일어나면 기지개 쭉','거울 보고 윙크 브이','가족에게 "좋은 아침~!"'],a:'아침 첫 인사를 먼저 건네면 하루 시작이 반짝반짝해져요.',w:['오하요 (おはよう)','좋은 아침']},
+ {p:'cat',t:'냥냥 사과',sub:'잘못했을 땐 바로 사과',s:['고양이 손을 모아요','고개를 살짝 숙여요','"미안해냥~" 진심으로'],a:'잘못하면 핑계 대신 "미안해" 먼저. 쿨한 갸루는 사과도 빨라요.',w:['고멘네 (ごめんね)','미안해']},
+ {p:'fheart',t:'선생님께 하트',sub:'고마움 표현하기',s:['수업 끝나고 인사','손가락 하트 살짝','"감사합니다~!"'],a:'가르쳐 주신 분께 고맙다고 말하면 배움이 더 즐거워져요.',w:['아리가토 (ありがとう)','고마워요']},
+ {p:'chin',t:'궁금해 포즈',sub:'모르면 물어보기!',s:['턱에 주먹을 대요','고개를 갸웃','"이거 왜 그래요?" 질문!'],a:'모르는 걸 물어보는 건 하나도 안 창피해요. 궁금한 갸루가 똑똑한 갸루!',w:['나니나니? (なになに?)','뭐야뭐야?']},
+ {p:'bunny',t:'깡총 점프 피스',sub:'기분 전환 스위치',s:['토끼 귀 V를 만들어요','제자리에서 깡총 3번','"기분 리셋 완료!"'],a:'기분이 꿀꿀하면 몸을 움직여요. 작은 점프 하나로도 기분이 바뀌어요.',w:['피용 (ぴょん)','깡총!']},
+ {p:'kiss',t:'잘 자 인사',sub:'하루 마무리는 다정하게',s:['손을 입 가까이','"오늘도 고마웠어"','손키스 쪽~'],a:'잠들기 전 가족에게 다정한 한마디. 내일 아침이 더 기다려져요.',w:['오야스미 (おやすみ)','잘 자']},
+ {p:'stand',t:'인사왕 피스',sub:'이웃에게 먼저 인사',s:['몸을 살짝 비스듬히','볼 옆에 V','"안녕하세요~!" 밝게'],a:'엘리베이터에서 만난 이웃에게 먼저 인사하면 동네가 따뜻해져요.',w:['콘니치와 (こんにちは)','안녕하세요']},
+ {p:'shy',t:'부탁 포즈',sub:'부탁은 공손하게',s:['두 손을 앞에 모아요','눈을 보고 또박또박','"도와줄 수 있어?"'],a:'부탁할 땐 예쁘게, 도움받으면 꼭 고맙다고. 그게 갸루 매너.',w:['오네가이 (おねがい)','부탁해']},
+ {p:'heart',t:'우정 하트',sub:'친구 기분 살피기',s:['양손 하트 준비','친구 얼굴을 살펴요','"괜찮아? 내가 있잖아!"'],a:'친구가 시무룩하면 먼저 다가가요. 따뜻한 한마디가 최고의 선물.',w:['다이죠부? (大丈夫?)','괜찮아?']},
+ {p:'jazz',t:'서프라이즈 반짝',sub:'좋은 소식엔 박수!',s:['두 팔을 활짝','반짝반짝 손 흔들기','"축하해~!!"'],a:'친구의 좋은 소식엔 진심으로 축하해요. 내 일처럼 기뻐하는 게 진짜 친구.',w:['오메데토 (おめでとう)','축하해']},
+ {p:'gpeace',t:'단체 사진 피스',sub:'모두 다 같이!',s:['키 작은 친구를 앞으로','모두 같이 갸루 피스','"치즈~!"'],a:'사진 찍을 때 혼자 빠진 친구가 없는지 살펴요. 모두가 주인공!',w:['민나 (みんな)','모두']},
+ {p:'hairflip',t:'자신감 헤어 플립',sub:'새 머리 자랑하기',s:['허리에 한 손','머리를 휙 넘겨요','"어때? 카와이지?"'],a:'바뀐 나를 당당하게 보여줘요. 나를 좋아하는 마음이 제일 예뻐요.',w:['이메챈 (イメチェン)','이미지 변신']},
+ {p:'under',t:'생각 중 피스',sub:'멈추고 생각하기',s:['턱 아래 V','눈을 위로 굴려요','"음~ 좋은 생각!"'],a:'화날 땐 바로 말하지 말고 셋 세고 생각해요. 차분한 갸루가 멋져요.',w:['춋토 맛테 (ちょっと待って)','잠깐만']},
+ {p:'banzai',t:'완주 만세',sub:'끝까지 해냈다!',s:['마지막까지 최선','결승선에서 두 팔 번쩍','"해냈다~!"'],a:'1등이 아니어도 끝까지 한 건 최고예요. 포기 안 한 나에게 박수!',w:['얏타 (やった)','해냈다!']},
+ {p:'cheeks',t:'맛있다 볼 감싸기',sub:'음식에 감사하기',s:['한 입 먹고 볼 감싸기','눈을 꼭 감고 음~','"잘 먹겠습니다!"'],a:'밥을 해준 사람에게 "맛있어요, 고마워요!" 한마디면 식탁이 반짝여요.',w:['오이시 (おいしい)','맛있어!']},
+ {p:'cat',t:'냥냥 정리왕',sub:'방 정리도 귀엽게',s:['고양이 손으로 물건 콕','제자리에 쏙쏙','"정리 끝냥!"'],a:'내 물건은 내가 정리! 깔끔한 방에서 기분도 반짝반짝.',w:['킷치리 (きっちり)','딱딱 깔끔하게']},
+ {p:'winkpeace',t:'비밀 윙크',sub:'약속은 꼭 지키기',s:['손가락 걸고 약속','한쪽 눈 찡긋','브이로 도장 쾅!'],a:'친구와의 약속, 비밀은 꼭 지켜요. 믿을 수 있는 갸루가 최고.',w:['야쿠소쿠 (約束)','약속']},
+ {p:'fheart',t:'동생에게 하트',sub:'양보하는 언니',s:['손가락 하트 준비','"먼저 해도 돼~"','동생에게 하트 발사'],a:'가끔은 먼저 양보해 봐요. 양보하는 마음이 진짜 언니 갸루.',w:['오네짱 (お姉ちゃん)','언니']},
+ {p:'hips',t:'파워 포즈 2분',sub:'시험 전 자신감 충전',s:['허리에 양손','다리를 어깨너비로','2분 동안 크게 숨쉬기'],a:'긴장될 땐 당당한 자세로 숨을 크게! 몸이 펴지면 마음도 펴져요.',w:['파와 (パワー)','파워 충전']},
+ {p:'kiss',t:'고마워 손키스',sub:'작은 친절에 감사',s:['도움을 받으면','손키스 쪽~','"정말 고마워!"'],a:'작은 친절도 그냥 지나치지 않기. 고마움을 표현하면 친절이 돌고 돌아요.',w:['칸샤 (感謝)','감사']},
+ {p:'chin',t:'경청 포즈',sub:'말 끊지 않기',s:['턱 괴고 눈 맞추기','끄덕끄덕 2번','다 들은 뒤 내 얘기'],a:'친구 말이 끝날 때까지 기다려요. 잘 듣는 사람 곁엔 친구가 모여요.',w:['운운 (うんうん)','응응, 그렇구나']},
+ {p:'bunny',t:'새 학기 토끼 피스',sub:'새로운 시작 응원',s:['토끼 귀 V','"잘 부탁해~!"','짝꿍에게 이름 묻기'],a:'새로운 반, 새로운 친구! 먼저 이름을 불러주면 금방 친해져요.',w:['요로시쿠 (よろしく)','잘 부탁해']},
+ {p:'shy',t:'솔직 고백',sub:'잘못은 숨기지 않기',s:['두 손 모으고 숨 크게','"사실은 내가…"','솔직하게 말해요'],a:'솔직하게 말하는 용기가 진짜 멋이에요. 말하고 나면 마음이 가벼워져요.',w:['쇼지키 (正直)','솔직']},
+ {p:'stand',t:'등교 피스',sub:'준비물 체크!',s:['가방 메고 한 손 V','준비물 하나씩 체크','"출발~!"'],a:'전날 밤 가방을 챙기면 아침이 여유로워요. 여유 있는 갸루가 예뻐요.',w:['잇테키마스 (いってきます)','다녀오겠습니다']},
+ {p:'gpeace',t:'가족 셀카 피스',sub:'가족과 추억 만들기',s:['가족 모두 모여요','다 같이 갸루 피스','"가족 최고~!"'],a:'가족과 웃는 사진은 보물이에요. 오늘 한 장 남겨 봐요.',w:['카조쿠 (家族)','가족']},
+ {p:'heart',t:'자연 사랑 하트',sub:'지구도 소중히',s:['쓰레기는 쓰레기통에','양손 하트를 하늘로','"지구야 사랑해!"'],a:'예쁜 갸루는 길도 예쁘게 써요. 작은 쓰레기 하나 줍기부터!',w:['키레이 (きれい)','깨끗해, 예뻐']},
+ {p:'jazz',t:'댄스 타임',sub:'음악엔 몸을 맡겨!',s:['좋아하는 노래 틀기','반짝 손으로 리듬','"노리노리~!"'],a:'잘 못 춰도 괜찮아요. 즐기는 사람이 제일 빛나요.',w:['노리노리 (ノリノリ)','신나신나']},
+ {p:'hairflip',t:'다시 도전 플립',sub:'틀려도 또 해보기',s:['틀린 문제 다시 보기','머리 휙! 마음 리셋','"한 번 더!"'],a:'틀리는 건 배우는 중이라는 뜻. 다시 하는 갸루가 결국 해내요.',w:['모 잇카이 (もう一回)','한 번 더']},
+ {p:'under',t:'반짝 눈빛 피스',sub:'목표 정하기',s:['턱 아래 V','오늘의 목표 1개 생각','"오늘은 이거 할 거야!"'],a:'작은 목표 하나를 정하고 해내면 자신감이 쑥쑥 자라요.',w:['모쿠효 (目標)','목표']},
+ {p:'cheeks',t:'꿀잠 볼 감싸기',sub:'일찍 자는 갸루',s:['폰은 내려놓기','볼 감싸고 "오늘 수고했어"','불 끄고 꿀잠'],a:'잘 자야 피부도 기분도 반짝! 일찍 자는 것도 갸루 뷰티 비법.',w:['스야스야 (すやすや)','새근새근']},
+ {p:'cat',t:'냥냥 스트레칭',sub:'몸도 마음도 말랑',s:['고양이처럼 기지개','손을 위로 쭉~','"냐아~ 개운해!"'],a:'오래 앉아 있었다면 쭉 펴 줘요. 말랑한 몸에 좋은 생각이 쏙쏙.',w:['노비노비 (のびのび)','쭉쭉 기지개']},
+ {p:'banzai',t:'친구 승리 만세',sub:'친구가 이기면 박수',s:['친구 결과 듣기','두 팔 번쩍 같이 만세','"역시 너야!"'],a:'친구가 잘하면 질투 대신 축하! 같이 기뻐하면 기쁨이 두 배.',w:['스고이 (すごい)','대단해!']},
 ];
-function dayNum(d=new Date()){return Math.floor((d.getTime()-d.getTimezoneOffset()*6e4)/864e5)}
-function dateKey(n){const d=new Date(n*864e5);return `${d.getUTCMonth()+1}/${d.getUTCDate()}`}
-let stepT=null;
+let lastL=-1;
 function buildManner(){
- const n=dayNum(),L=LESSONS[n%LESSONS.length];
- const d=new Date();
- $('#dayTag').textContent=`${d.getMonth()+1}월 ${d.getDate()}일 · 오늘의 포즈`;
+ let n;do{n=Math.floor(Math.random()*LESSONS.length)}while(n===lastL&&LESSONS.length>1);lastL=n;const L=LESSONS[n];
+ $('#dayTag').textContent=`오늘의 포즈 #${n+1} / ${LESSONS.length}`;
  {const im=new Image();im.onload=()=>$('#poseImg').style.backgroundImage=`url(${im.src})`;im.onerror=()=>$('#poseImg').style.backgroundImage='url(assets/poses/gpeace.webp)';im.src=`assets/poses/${L.p}.webp`}
  $('#lt').textContent=L.t;$('#ls').textContent=L.sub;
  $('#steps').innerHTML=L.s.map((s,i)=>`<li><span>${i+1}</span>${s}</li>`).join('');
- let k=0;clearInterval(stepT);const hi=()=>{$$('#steps li').forEach((li,i)=>li.classList.toggle('on',i===k%3));k++};hi();stepT=setInterval(hi,1600);
- $('#la').textContent=L.a;$('#lw').textContent=L.w[0];$('#lwm').textContent=L.w[1];
- $('#lm').textContent='✔ '+L.m;$('#ltot').textContent=LESSONS.length;
- const st=LS.get('stamps',{});
- $('#mdone').textContent=st[n]?'✔ 오늘 미션 완료!':'따라 했어요! 스티커 받기';
- $('#mdone').onclick=()=>{const s=LS.get('stamps',{});s[n]=1;LS.set('stamps',s);toast('💖 스티커 획득! 오늘도 아게아게↑');buildManner()};
- let html='';for(let i=6;i>=0;i--){const k=n-i;html+=`<div class="stamp ${st[k]?'got':''}"><i>${st[k]?'💖':'♡'}</i>${dateKey(k)}</div>`}
- $('#stamps').innerHTML=html+`<div style="align-self:center;color:#ff6fae;margin-left:6px">모은 스티커 ${Object.keys(st).length}개</div>`;
+ $('#la').textContent=L.a;$('#lw').textContent=L.w[0];$('#lwm').textContent='= '+L.w[1];
 }
+$('#nextPose').onclick=buildManner;
 
 /* ================= 게임 ================= */
 const gcv=$('#gcv'),gx=gcv.getContext('2d');const GH=400;let GW=700;
