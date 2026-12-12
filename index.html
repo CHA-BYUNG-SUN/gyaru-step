@@ -484,7 +484,8 @@ function land(pl){
   else{addText(P.x,P.y-130,PRAISE[Math.floor(Math.random()*PRAISE.length)]+' +10');burst(P.x,P.y,'#fff')}
  }
 }
-function gameOver(){G.state='over';G.overT=G.t;const b=LS.get('best',0);if(G.score>b){LS.set('best',G.score);G.newBest=true}
+const OVERMSG=['앗! 떨어졌다 피엔🥺','에~ 마지 무리🥲','텐션 다운… 피엔💧','발이 미끄러졌어😵','이건 노카운트지?😤','갸루는 안 울어!💪','야바이~ 한 번 더!🔥','오찌따… 근데 귀여움💕','츄~ 다음엔 성공각💋','아게아게로 다시 가자☆'];let overIx=-1;
+function gameOver(){G.state='over';G.overT=G.t;{let i;do{i=Math.random()*OVERMSG.length|0}while(i===overIx&&OVERMSG.length>1);overIx=i;G.overMsg=OVERMSG[i]}const b=LS.get('best',0);if(G.score>b){LS.set('best',G.score);G.newBest=true}
  if(G.score>0){const R=LS.get('rank',{}),d=new Date(),cur=R[galName];
   if(!cur||G.score>cur.s){R[galName]={s:G.score,cfg:Object.assign({},gal),d:`${d.getMonth()+1}/${d.getDate()}`};LS.set('rank',R)}}
  const list=rankList();G.rankNo=list.findIndex(x=>x.n===galName)+1;
@@ -739,7 +740,7 @@ function overlay(c){
   c.fillText('공중에서 한 번 더 누르면 이단 점프! ★',GW/2,by+132);
   c.fillStyle='#b48cff';c.font='18px Jua,sans-serif';c.fillText(`${galName}, 출발~!`,GW/2,by+170);
  }else{
-  c.fillText('앗! 떨어졌다 피엔🥺',GW/2,by+46);c.fillStyle='#a0577a';c.font='21px Jua,sans-serif';
+  {const m=G.overMsg||OVERMSG[0];let fz=30;c.font=fz+'px Jua,sans-serif';while(c.measureText(m).width>bw-30&&fz>18){fz--;c.font=fz+'px Jua,sans-serif'}c.fillText(m,GW/2,by+46)}c.fillStyle='#a0577a';c.font='21px Jua,sans-serif';
   c.fillText(`점수 ${G.score}  ·  별 ${G.stars_}개`,GW/2,by+88);
   if(G.newBest){c.fillStyle='#e0a000';c.fillText('✨ 최고 기록 갱신! 마지 야바이! ✨',GW/2,by+120)}
   else if(G.rankNo){c.fillStyle='#e0a000';c.fillText(`🏆 ${galName} 랭킹 ${G.rankNo}위!`,GW/2,by+120)}
