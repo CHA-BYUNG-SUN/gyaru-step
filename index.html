@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>나만의 갸루 ♡ 갸루 스텝</title>
 <meta name="claude:search" content="애니메이션풍 갸루 종이인형 꾸미기와 원버튼 점프 게임. 옷, 헤어, 머리색, 모자, 신발, 화장, 눈, 입, 피부색을 골라 종이옷처럼 겹쳐 입혀 나만의 갸루를 만들고, 매일 바뀌는 갸루 포즈와 애티튜드를 배운 뒤, 버튼을 누르는 시간만큼 멀리 뛰어 계단을 건너는 파스텔 핑크 게임을 해요. 드레스업 게임, 종이인형, 원버튼 플랫포머.">
+<!-- 폰 홈 화면에 추가할 때 아이콘과 이름 -->
+<meta name="apple-mobile-web-app-title" content="나만의 갸루">
+<meta name="application-name" content="나만의 갸루">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#ff9cc6">
+<link rel="apple-touch-icon" href="assets/icons/icon_A_180.png">
+<link rel="icon" type="image/png" href="assets/icons/icon_A_192.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
 <style>
@@ -789,7 +798,7 @@ async function init(){
  setTimeout(async()=>{const q=[];for(const cat of Object.keys(MAN))for(const id of Object.keys(MAN[cat]))q.push(layerSrc(cat,id));
   const run=async()=>{while(q.length){await loadImg(q.shift())}};await Promise.all([run(),run(),run()])},1500);
 }
-window.__gal={get dollX(){return dollX},get popSide(){return popSide},get G(){return G},press,release,updateGame,newGame,show,get gal(){return gal},refreshDoll};
+window.__gal={get dollX(){return dollX},get popSide(){return popSide},get G(){return G},press,release,updateGame,newGame,show,get gal(){return gal},refreshDoll,composeDoll};
 init();
 }
 </script>
