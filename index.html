@@ -154,7 +154,7 @@ footer{text-align:center;font-size:14px;color:#e0609a;padding:10px 0 26px}
  <section id="rank">
   <div class="card">
    <h2>🏆 갸루 스텝 랭킹</h2>
-   <p style="margin:0 0 12px;font-size:14px;color:#c07a9a">이름마다 가장 높은 점수로 줄을 세워요. (이 폰에서 한 기록)</p>
+   <p style="margin:0 0 12px;font-size:14px;color:#c07a9a">이름마다 가장 높은 점수로 줄을 세워요. <span id="rankSrc">(모든 폰의 기록)</span></p>
    <div id="rankList"></div>
    <button class="btn gold" id="goGame" style="width:100%;margin-top:6px">🎮 도전하러 가기</button>
    <p class="hint">🎮 게임 방법: 길게 누르면 멀리 · 짧게 누르면 조금 · 공중에서 한 번 더 누르면 이단 점프 <span class="kb">(PC는 스페이스바)</span></p>
@@ -487,13 +487,47 @@ function land(pl){
 function gameOver(){G.state='over';G.overT=G.t;const b=LS.get('best',0);if(G.score>b){LS.set('best',G.score);G.newBest=true}
  if(G.score>0){const R=LS.get('rank',{}),d=new Date(),cur=R[galName];
   if(!cur||G.score>cur.s){R[galName]={s:G.score,cfg:Object.assign({},gal),d:`${d.getMonth()+1}/${d.getDate()}`};LS.set('rank',R)}}
- const list=rankList();G.rankNo=list.findIndex(x=>x.n===galName)+1;}
+ const list=rankList();G.rankNo=list.findIndex(x=>x.n===galName)+1;
+ if(G.score>0){const g0=G,nm=galName,R=LS.get('rank',{})[nm];
+  if(R)submitCloud(nm,R.s,R.cfg,R.d).then(ok=>{if(ok){const done=LS.get('rankSynced',{});done[nm]=R.s;LS.set('rankSynced',done)}return fetchCloudRank()}).then(L=>{if(L&&g0===G){const i=L.findIndex(x=>x.n===rankId(nm));if(i>=0)G.rankNo=i+1}})}}
+
+/* ================= 모두의 랭킹 (Firebase Firestore, 주소로 직접 읽고 쓰기) ================= */
+const FS_KEY='AIzaSyDcXDwG9q6znsmgR-zV4fIYqNVMzQDNEYI',FS_BASE='https://firestore.googleapis.com/v1/projects/gyaru-step/databases/(default)/documents';
+const rankId=n=>n.replace(/\//g,'_').slice(0,20);
+function toFS(v){if(typeof v==='number')return{integerValue:String(Math.round(v))};if(typeof v==='string')return{stringValue:v};
+ if(v&&typeof v==='object'){const f={};for(const[k,x]of Object.entries(v))if(x!=null)f[k]=toFS(x);return{mapValue:{fields:f}}}return{nullValue:null}}
+function fromFS(v){if(!v)return null;if('integerValue'in v)return+v.integerValue;if('doubleValue'in v)return v.doubleValue;if('stringValue'in v)return v.stringValue;
+ if('mapValue'in v){const o={};for(const[k,x]of Object.entries(v.mapValue.fields||{}))o[k]=fromFS(x);return o}return null}
+let cloudRank=null;
+// 다른 폰에서 온 꾸밈 값은 실제 있는 항목만 받아들인다
+function cleanCfg(c){const o={};if(!c||typeof c!=='object')return o;for(const cat of CATS){const v=c[cat.k];if(typeof v==='string'&&cat.o.some(x=>x[0]===v))o[cat.k]=v}return o}
+async function fetchCloudRank(){
+ try{const r=await fetch(`${FS_BASE}:runQuery?key=${FS_KEY}`,{method:'POST',headers:{'Content-Type':'application/json'},
+   body:JSON.stringify({structuredQuery:{from:[{collectionId:'rank'}],orderBy:[{field:{fieldPath:'s'},direction:'DESCENDING'}],limit:50}})});
+  if(!r.ok)throw 0;const j=await r.json();
+  cloudRank=j.filter(x=>x.document).map(x=>{const f=x.document.fields||{};return{n:String(fromFS(f.n)||'').slice(0,20),s:+fromFS(f.s)||0,cfg:cleanCfg(fromFS(f.cfg)),d:String(fromFS(f.d)||'').slice(0,10)}}).filter(x=>x.n&&x.s>0);
+  return cloudRank}catch(e){return null}}
+async function submitCloud(n,sc,cfg,d){
+ const id=rankId(n);if(!id)return false;
+ try{const g=await fetch(`${FS_BASE}/rank/${encodeURIComponent(id)}?key=${FS_KEY}`);
+  if(g.ok){const j=await g.json();if((fromFS(j.fields&&j.fields.s)||0)>=sc)return true}
+  const body={fields:{n:toFS(id),s:toFS(sc),cfg:toFS(cfg),d:toFS(d)}};
+  const r=await fetch(`${FS_BASE}/rank/${encodeURIComponent(id)}?key=${FS_KEY}`,{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  return r.ok}catch(e){return false}}
+// 예전에 이 폰에만 저장된 기록도 한 번 올려 둔다
+async function syncLocalRank(){const R=LS.get('rank',{}),done=LS.get('rankSynced',{});
+ for(const[n,v]of Object.entries(R)){if(done[n]>=v.s)continue;if(await submitCloud(n,v.s,v.cfg,v.d)){done[n]=v.s;LS.set('rankSynced',done)}}}
 function rankList(){const R=LS.get('rank',{});return Object.entries(R).map(([n,v])=>Object.assign({n},v)).sort((a,b)=>b.s-a.s)}
 async function buildRank(){
- const L=rankList();
+ let L=rankList();
+ const cl=await fetchCloudRank();
+ if(cl){const loc=Object.fromEntries(L.map(x=>[rankId(x.n),x]));const m=Object.fromEntries(cl.map(x=>[x.n,x]));
+  for(const[k,x]of Object.entries(loc))if(!m[k]||m[k].s<x.s)m[k]=Object.assign({},x,{n:k});
+  L=Object.values(m).sort((a,b)=>b.s-a.s);$('#rankSrc').textContent='(모든 폰의 기록)'}
+ else $('#rankSrc').textContent='(인터넷 연결이 없어 이 폰 기록만 보여요)';
  if(!L.length){$('#rankList').innerHTML='<p style="text-align:center;font-size:18px;color:#e0609a;padding:20px 0">아직 기록이 없어요!<br>게임하고 1등 해보자 ✨</p>';return}
  const medal=['🥇','🥈','🥉'];
- $('#rankList').innerHTML=L.slice(0,20).map((x,i)=>`<div class="rankRow ${x.n===galName?'me':''}"><div class="no">${medal[i]||i+1}</div><div class="face" data-i="${i}"></div><div class="nm">${x.n.replace(/[<>&]/g,'')}<small>${x.d}</small></div><div class="sc">${x.s}</div></div>`).join('');
+ $('#rankList').innerHTML=L.slice(0,20).map((x,i)=>`<div class="rankRow ${rankId(x.n)===rankId(galName)?'me':''}"><div class="no">${medal[i]||i+1}</div><div class="face" data-i="${i}"></div><div class="nm">${x.n.replace(/[<>&]/g,'')}<small>${x.d}</small></div><div class="sc">${x.s}</div></div>`).join('');
  for(const el of $$('#rankList .face')){const x=L[+el.dataset.i];const g=Object.assign({},gal,x.cfg);
   const d=await composeDoll(g);const c=mkc(120,120);c.getContext('2d').drawImage(d,136,40,240,240,0,0,120,120);el.style.backgroundImage=`url(${c.toDataURL()})`}
 }
@@ -796,7 +830,7 @@ async function init(){
  for(const k of['makeup','eyes','lips'])if(!gal[k])gal[k]='none';
  buildCats();buildSaved();updateLocks();newGame();await refreshDoll();
  $('#loading').remove();requestAnimationFrame(loop);
- setTimeout(prepNext,300);
+ setTimeout(prepNext,300);setTimeout(syncLocalRank,2500);
  // 옷·머리 그림을 조용히 미리 받아 두면 랜덤·고르기가 빨라진다
  setTimeout(async()=>{const q=[];for(const cat of Object.keys(MAN))for(const id of Object.keys(MAN[cat]))q.push(layerSrc(cat,id));
   const run=async()=>{while(q.length){await loadImg(q.shift())}};await Promise.all([run(),run(),run()])},1500);
