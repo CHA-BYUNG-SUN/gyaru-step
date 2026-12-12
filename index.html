@@ -248,7 +248,7 @@ async function composeJump(g){
  const o=mkc(DW,DH),ox=o.getContext('2d');for(let i=0;i<16;i++){const a=i/16*Math.PI*2;ox.drawImage(s,Math.cos(a)*7,Math.sin(a)*7)}ox.drawImage(c,0,0);
  const k=Object.keys(JDOLL);if(k.length>6)delete JDOLL[k[0]];return JDOLL[key]=o}
 // 옆모습 점프: 몸 가운데를 기준으로, 앞모습과 머리 크기가 비슷하게
-function drawJump(c,img,x,y,h,rot,sq){const s=h/FOOT*1.35,cy=y-h*.5;c.save();c.imageSmoothingQuality="high";c.translate(x,cy);c.rotate(rot);c.scale(s*(1-sq*.08),s*(1+sq*.1));
+function drawJump(c,img,x,y,h,rot,sq){const s=h/FOOT*1.0,cy=y-h*.5;c.save();c.imageSmoothingQuality="high";c.translate(x,cy);c.rotate(rot);c.scale(s*(1-sq*.08),s*(1+sq*.1));
  c.drawImage(img,-(JBOX.x0+JBOX.x1)/2,-(JBOX.y0+JBOX.y1)/2);c.restore()}
 function pick(cat,ids){const m=MAN&&MAN[cat]||{};return ids.find(i=>m[i])}
 async function refreshDoll(){const v=++dollVer;const g=Object.assign({},gal);const d=await composeDoll(g);
