@@ -211,17 +211,12 @@ function recolorHair(img,spec){const c=mkc(img.width,img.height),x=c.getContext(
   else{const k=(t-.5)*2;o=[b[0]+(e[0]-b[0])*k,b[1]+(e[1]-b[1])*k,b[2]+(e[2]-b[2])*k]}
   p[i]=o[0];p[i+1]=o[1];p[i+2]=o[2]}
  x.putImageData(d,0,0);return c}
-// 옷 그림에 같이 붙어 나온 맨살도 고른 피부색으로 (몸 그림과 색이 거의 같은 곳만)
-const BPX=new Map();
-function tintOutfitSkin(img,m,mul,body=BODYIMG){const c=mkc(img.width,img.height),x=c.getContext('2d');x.drawImage(img,0,0);
- if(mul[0]===1&&mul[1]===1&&mul[2]===1)return c;
- if(!BPX.has(body)){const b=mkc(DW,DH),bx=b.getContext('2d');bx.drawImage(body,0,0);BPX.set(body,bx.getImageData(0,0,DW,DH).data)}const BODYPX=BPX.get(body);
- const d=x.getImageData(0,0,c.width,c.height),p=d.data,W=c.width;
- for(let i=0;i<p.length;i+=4){if(!p[i+3])continue;const r=p[i],g=p[i+1],b=p[i+2];
-  if(!(r>225&&g>172&&b>150&&r-g>=16&&r-g<=62&&g-b>=4&&g-b<=26))continue;
-  const px=(i>>2)%W+m.x,py=((i>>2)/W|0)+m.y;if(px<0||py<0||px>=DW||py>=DH)continue;const j=(py*DW+px)*4;
-  if(!BODYPX[j+3]||Math.max(Math.abs(r-BODYPX[j]),Math.abs(g-BODYPX[j+1]),Math.abs(b-BODYPX[j+2]))>=28)continue;
-  p[i]=r*mul[0];p[i+1]=g*mul[1];p[i+2]=b*mul[2]}
+// 옷 그림에 같이 붙어 나온 맨살도 고른 피부색으로: 미리 만든 살 영역 그림(outfit_skin)을 따른다
+function tintOutfitSkin(img,mask,mul){const c=mkc(img.width,img.height),x=c.getContext('2d');x.drawImage(img,0,0);
+ if(!mask||(mul[0]===1&&mul[1]===1&&mul[2]===1))return c;
+ const mc=mkc(img.width,img.height),mx=mc.getContext('2d');mx.drawImage(mask,0,0);const mp=mx.getImageData(0,0,c.width,c.height).data;
+ const d=x.getImageData(0,0,c.width,c.height),p=d.data;
+ for(let i=0;i<p.length;i+=4){if(!p[i+3]||mp[i]<128)continue;p[i]*=mul[0];p[i+1]*=mul[1];p[i+2]*=mul[2]}
  x.putImageData(d,0,0);return c}
 async function getLayer(cat,id,g){
  if(!id||id==='none')return null;
@@ -232,7 +227,7 @@ async function getLayer(cat,id,g){
  const m=MAN[cat][id];let cv;
  if(cat==='hair')cv=recolorHair(img,g.hairColor);
  else if(['makeup','eyes','lips'].includes(cat))cv=tintSkin(img,mul);
- else if(cat==='outfit')cv=tintOutfitSkin(img,m,mul);
+ else if(cat==='outfit')cv=tintOutfitSkin(img,await loadImg(`assets/layers/outfit_skin/${id}.png`),mul);
  else cv=img;
  return PROC[key]={cv,x:m.x,y:m.y};
 }
@@ -259,7 +254,7 @@ async function composeJump(g){
  const mul=SKIN.find(s=>s[0]===g.skin)[2];const c=mkc(DW,DH),x=c.getContext('2d');x.drawImage(tintSkin(JBODY,mul),0,0);
  for(const cat of JORDER){const id=g[cat];if(!id||id==='none'||!MAN['j_'+cat]||!MAN['j_'+cat][id])continue;
   const img=await loadImg(layerSrc('j_'+cat,id));if(!img)continue;const m=MAN['j_'+cat][id];
-  x.drawImage(cat==='hair'?recolorHair(img,g.hairColor):cat==='outfit'?tintOutfitSkin(img,m,mul,JBODY):img,m.x,m.y)}
+  x.drawImage(cat==='hair'?recolorHair(img,g.hairColor):cat==='outfit'?tintOutfitSkin(img,await loadImg(`assets/layers/j_outfit_skin/${id}.png`),mul):img,m.x,m.y)}
  const s=mkc(DW,DH),sx=s.getContext('2d');sx.drawImage(c,0,0);sx.globalCompositeOperation='source-in';sx.fillStyle='#fff';sx.fillRect(0,0,DW,DH);
  const o=mkc(DW,DH),ox=o.getContext('2d');for(let i=0;i<16;i++){const a=i/16*Math.PI*2;ox.drawImage(s,Math.cos(a)*7,Math.sin(a)*7)}ox.drawImage(c,0,0);
  const k=Object.keys(JDOLL);if(k.length>6)delete JDOLL[k[0]];return JDOLL[key]=o}
