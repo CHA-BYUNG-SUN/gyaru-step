@@ -211,25 +211,41 @@ function recolorHair(img,spec){const c=mkc(img.width,img.height),x=c.getContext(
   else{const k=(t-.5)*2;o=[b[0]+(e[0]-b[0])*k,b[1]+(e[1]-b[1])*k,b[2]+(e[2]-b[2])*k]}
   p[i]=o[0];p[i+1]=o[1];p[i+2]=o[2]}
  x.putImageData(d,0,0);return c}
+// 옷 그림에 같이 붙어 나온 맨살도 고른 피부색으로 (몸 그림과 색이 거의 같은 곳만)
+const BPX=new Map();
+function tintOutfitSkin(img,m,mul,body=BODYIMG){const c=mkc(img.width,img.height),x=c.getContext('2d');x.drawImage(img,0,0);
+ if(mul[0]===1&&mul[1]===1&&mul[2]===1)return c;
+ if(!BPX.has(body)){const b=mkc(DW,DH),bx=b.getContext('2d');bx.drawImage(body,0,0);BPX.set(body,bx.getImageData(0,0,DW,DH).data)}const BODYPX=BPX.get(body);
+ const d=x.getImageData(0,0,c.width,c.height),p=d.data,W=c.width;
+ for(let i=0;i<p.length;i+=4){if(!p[i+3])continue;const r=p[i],g=p[i+1],b=p[i+2];
+  if(!(r>225&&g>172&&b>150&&r-g>=16&&r-g<=62&&g-b>=4&&g-b<=26))continue;
+  const px=(i>>2)%W+m.x,py=((i>>2)/W|0)+m.y;if(px<0||py<0||px>=DW||py>=DH)continue;const j=(py*DW+px)*4;
+  if(!BODYPX[j+3]||Math.max(Math.abs(r-BODYPX[j]),Math.abs(g-BODYPX[j+1]),Math.abs(b-BODYPX[j+2]))>=28)continue;
+  p[i]=r*mul[0];p[i+1]=g*mul[1];p[i+2]=b*mul[2]}
+ x.putImageData(d,0,0);return c}
 async function getLayer(cat,id,g){
  if(!id||id==='none')return null;
  const mul=SKIN.find(s=>s[0]===g.skin)[2];
- const key=cat==='hair'?`hair/${id}/${g.hairColor}`:(['makeup','eyes','lips'].includes(cat)?`${cat}/${id}/${g.skin}`:`${cat}/${id}`);
+ const key=cat==='hair'?`hair/${id}/${g.hairColor}`:(['makeup','eyes','lips','outfit'].includes(cat)?`${cat}/${id}/${g.skin}`:`${cat}/${id}`);
  if(PROC[key])return PROC[key];
  const img=await loadImg(layerSrc(cat,id));if(!img)return null;
  const m=MAN[cat][id];let cv;
  if(cat==='hair')cv=recolorHair(img,g.hairColor);
  else if(['makeup','eyes','lips'].includes(cat))cv=tintSkin(img,mul);
+ else if(cat==='outfit')cv=tintOutfitSkin(img,m,mul);
  else cv=img;
  return PROC[key]={cv,x:m.x,y:m.y};
 }
 const DOLL={};let BODYIMG=null,FOOT=760,DW=512,DH=768;
+// 머리띠가 머리카락 위에 닿도록 헤어마다 높이를 맞춘다
+const HAIRTOP={"twin_curl":37,"long_wave":36,"hime":35,"high_pony":60,"side_pony":41,"bob":42,"dango":53,"half_up":41,"braids":33,"drill":38,"low_twin":35,"short_fluffy":27,"wolf":33,"messy_bun":30,"cat_buns":44,"long_straight":36,"curly_perm":46,"space_twin":64,"crown_braid":34,"shoulder_wave":38},HATCB={"cat_ears":55,"bunny_ears":43,"bear_ears":30,"tiara":49,"pearl_band":27,"sailor_hat":48},HATREL=["ribbon","heart_shades","flower_crown","halo","crown","devil"];
+function hatDy(g){const t=HAIRTOP[g.hair];if(t==null)return 0;if(HATCB[g.hat]!=null)return t+19-HATCB[g.hat];if(HATREL.includes(g.hat))return t-36;return 0}
 async function composeDoll(g){
  const key=JSON.stringify(g);if(DOLL[key])return DOLL[key];
  const c=mkc(DW,DH),x=c.getContext('2d');
  const bk='body/'+g.skin;if(!PROC[bk])PROC[bk]={cv:tintSkin(BODYIMG,SKIN.find(s=>s[0]===g.skin)[2]),x:0,y:0};
  x.drawImage(PROC[bk].cv,0,0);
- for(const cat of ORDER){const L=await getLayer(cat,g[cat],g);if(L)x.drawImage(L.cv,L.x,L.y)}
+ for(const cat of ORDER){const L=await getLayer(cat,g[cat],g);if(L)x.drawImage(L.cv,L.x,L.y+(cat==='hat'?hatDy(g):0))}
  // 흰 스티커 테두리
  const s=mkc(DW,DH),sx=s.getContext('2d');sx.drawImage(c,0,0);sx.globalCompositeOperation='source-in';sx.fillStyle='#fff';sx.fillRect(0,0,DW,DH);
  const o=mkc(DW,DH),ox=o.getContext('2d');for(let i=0;i<16;i++){const a=i/16*Math.PI*2;ox.drawImage(s,Math.cos(a)*7,Math.sin(a)*7)}ox.drawImage(c,0,0);
@@ -243,12 +259,12 @@ async function composeJump(g){
  const mul=SKIN.find(s=>s[0]===g.skin)[2];const c=mkc(DW,DH),x=c.getContext('2d');x.drawImage(tintSkin(JBODY,mul),0,0);
  for(const cat of JORDER){const id=g[cat];if(!id||id==='none'||!MAN['j_'+cat]||!MAN['j_'+cat][id])continue;
   const img=await loadImg(layerSrc('j_'+cat,id));if(!img)continue;const m=MAN['j_'+cat][id];
-  x.drawImage(cat==='hair'?recolorHair(img,g.hairColor):cat==='outfit'?img:img,m.x,m.y)}
+  x.drawImage(cat==='hair'?recolorHair(img,g.hairColor):cat==='outfit'?tintOutfitSkin(img,m,mul,JBODY):img,m.x,m.y)}
  const s=mkc(DW,DH),sx=s.getContext('2d');sx.drawImage(c,0,0);sx.globalCompositeOperation='source-in';sx.fillStyle='#fff';sx.fillRect(0,0,DW,DH);
  const o=mkc(DW,DH),ox=o.getContext('2d');for(let i=0;i<16;i++){const a=i/16*Math.PI*2;ox.drawImage(s,Math.cos(a)*7,Math.sin(a)*7)}ox.drawImage(c,0,0);
  const k=Object.keys(JDOLL);if(k.length>6)delete JDOLL[k[0]];return JDOLL[key]=o}
 // 옆모습 점프: 몸 가운데를 기준으로, 앞모습과 머리 크기가 비슷하게
-function drawJump(c,img,x,y,h,rot,sq){const s=h/FOOT*1.0,cy=y-h*.5;c.save();c.imageSmoothingQuality="high";c.translate(x,cy);c.rotate(rot);c.scale(s*(1-sq*.08),s*(1+sq*.1));
+function drawJump(c,img,x,y,h,rot,sq){const s=h/FOOT*.85,cy=y-h*.5;c.save();c.imageSmoothingQuality="high";c.translate(x,cy);c.rotate(rot);c.scale(s*(1-sq*.08),s*(1+sq*.1));
  c.drawImage(img,-(JBOX.x0+JBOX.x1)/2,-(JBOX.y0+JBOX.y1)/2);c.restore()}
 function pick(cat,ids){const m=MAN&&MAN[cat]||{};return ids.find(i=>m[i])}
 async function refreshDoll(){const v=++dollVer;const g=Object.assign({},gal);const d=await composeDoll(g);
