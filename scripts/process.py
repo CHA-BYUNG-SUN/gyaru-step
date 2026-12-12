@@ -11,18 +11,23 @@ def greenish(B): return (B[..., 1] > 170) & (B[..., 0] < 150) & (B[..., 2] < 150
 def cut(A, B, cat):
     d = np.abs(A - B).sum(2)
     face = cat in ('makeup', 'eyes', 'lips')
-    m = d > (45 if face else 70)
-    m = nd.binary_opening(m, iterations=2 if face else 3)
-    m = nd.binary_closing(m, iterations=6)
+    acc = cat == 'acc'; soft = cat in ('shoes', 'hat')
+    m = d > (45 if face else 55 if acc else 32 if soft else 70)
+    if cat == 'shoes': m[:1050] = False
+    if cat == 'hat': m[720:] = False; m[360:720, 290:735] = False
+    m = nd.binary_opening(m, iterations=(3 if cat == 'hat' else 1) if soft else 2 if face else 3)
+    m = nd.binary_closing(m, iterations=10 if soft else 6)
     m = nd.binary_fill_holes(m)
     lab, n = nd.label(m)
     if n:
         sizes = nd.sum(m, lab, range(1, n + 1))
-        m = np.isin(lab, [i + 1 for i, s in enumerate(sizes) if s > (300 if face else 2500)])
+        m = np.isin(lab, [i + 1 for i, s in enumerate(sizes) if s > (300 if face else 500 if acc else 900 if soft else 2500)])
     if face:  # 얼굴 범위 밖 잡음 제거
         z = np.zeros_like(m); z[330:800, 250:780] = True; m &= z
     m = nd.binary_dilation(m, iterations=4)
-    m &= ~(B.min(2) > 246)          # 흰 배경
+    wb = B.min(2) > 246; lab2, _ = nd.label(wb)   # 테두리에 닿은 흰색만 배경
+    edge = np.unique(np.concatenate([lab2[0], lab2[-1], lab2[:, 0], lab2[:, -1]])); edge = edge[edge > 0]
+    m &= ~np.isin(lab2, edge)
     m &= ~greenish(B)               # 초록 크로마
     a = nd.gaussian_filter(m.astype(float), .7)
     return a

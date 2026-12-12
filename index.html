@@ -17,15 +17,36 @@ header{position:sticky;top:0;z-index:5;background:linear-gradient(180deg,#ffb6d3
 .logo{font-size:26px;color:#fff;letter-spacing:1px;text-shadow:0 2px 0 #ff6fae,2px 0 0 #ff6fae,-2px 0 0 #ff6fae,0 -2px 0 #ff6fae;display:flex;align-items:center;gap:8px}
 .logo small{font-size:13px;text-shadow:none;color:#fff;background:#ff6fae;border-radius:999px;padding:2px 10px}
 nav{display:flex;gap:6px;margin-top:8px}
-nav button{flex:1;border:0;border-radius:16px 16px 0 0;padding:10px 4px;font:inherit;font-size:16px;background:rgba(255,255,255,.4);color:#fff;cursor:pointer;min-height:44px}
+nav button{flex:1;border:0;border-radius:16px 16px 0 0;padding:10px 2px;font:inherit;font-size:15px;white-space:nowrap;background:rgba(255,255,255,.4);color:#fff;cursor:pointer;min-height:44px}
 nav button.on{background:#fff3f8;color:var(--pink)}
 nav button.lock{opacity:.7}
 main{max-width:1000px;margin:0 auto;padding:14px}
 section{display:none}section.on{display:block}
 .card{background:#fff;border-radius:24px;border:3px dashed #ffb6d3;box-shadow:0 0 0 5px #fff,0 6px 0 5px #ffd3e5;padding:14px;margin:6px 4px 18px}
-.dressWrap{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:10px}
-@media (max-width:720px){.dressWrap{grid-template-columns:minmax(0,1fr)}}
-#pv{width:100%;aspect-ratio:4/5;display:block;border-radius:20px}
+.dressCard{max-width:560px;margin:4px auto 14px}
+.stage{position:relative;border-radius:20px;overflow:hidden}
+#pv{width:100%;height:min(calc(100svh - 300px),128vw,640px);min-height:380px;display:block;border-radius:20px}
+.side{position:absolute;top:44px;bottom:8px;display:flex;flex-direction:column;justify-content:center;gap:6px;z-index:2}
+.side.l{left:6px}.side.r{right:6px}
+.side button{width:58px;min-height:52px;border-radius:16px;border:2.5px solid #fff;background:rgba(255,246,250,.92);box-shadow:0 2px 0 #ffc9de;font:inherit;font-size:12px;color:#e0609a;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;padding:3px 0}
+.side button i{font-style:normal;font-size:20px}
+.side button.on{background:var(--pink);color:#fff;box-shadow:0 2px 0 #d94c8a}
+.pop{position:absolute;top:8px;bottom:8px;width:min(54%,280px);background:rgba(255,255,255,.97);border-radius:20px;border:3px solid #ffb6d3;box-shadow:0 6px 18px rgba(230,90,150,.25);z-index:3;display:flex;flex-direction:column;transition:transform .22s,opacity .22s;opacity:0;pointer-events:none}
+.pop.l{left:6px;transform:translateX(-30px)}.pop.r{right:6px;transform:translateX(30px)}
+.pop.on{opacity:1;transform:none;pointer-events:auto}
+.popHead{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 4px 14px;color:var(--pink);font-size:18px}
+.popHead button{border:0;background:#ffe3ee;color:#e0609a;border-radius:50%;width:34px;height:34px;font:inherit;font-size:16px;cursor:pointer}
+.saved{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;align-items:center;font-size:14px;color:#e0609a}
+.saved .chip{display:flex;align-items:center;border:2px solid #ffc9de;background:#fff6fa;border-radius:999px;overflow:hidden}
+.saved .chip button{border:0;background:none;font:inherit;color:#e0609a;cursor:pointer;padding:6px 10px;min-height:34px}
+.saved .chip button+button{padding:6px 9px 6px 2px;color:#ffaacb}
+.rankRow{display:grid;grid-template-columns:44px 58px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 10px;border-radius:18px;background:#fff6fa;border:2px solid #ffe3ee;margin-bottom:8px}
+.rankRow.me{border-color:var(--pink);background:#ffe6f1}
+.rankRow .no{font-size:24px;text-align:center;color:#e0609a}
+.rankRow .face{width:58px;height:58px;border-radius:50%;background:#fff center/cover no-repeat;border:3px solid #fff;box-shadow:0 0 0 2px #ffc9de}
+.rankRow .nm{font-size:18px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rankRow .nm small{display:block;font-size:12px;color:#c07a9a}
+.rankRow .sc{font-size:22px;color:var(--pink)}
 .nameRow{display:flex;gap:8px;margin-top:10px;align-items:center}
 .nameRow input{flex:1;font:inherit;font-size:17px;padding:9px 12px;border-radius:14px;border:3px solid #ffc9de;color:var(--pink);outline:none;min-height:44px}
 .btn{border:0;font:inherit;cursor:pointer;border-radius:18px;padding:11px 16px;font-size:17px;color:#fff;background:#ff8cc0;box-shadow:0 4px 0 #e85f9c;min-height:46px}
@@ -37,10 +58,11 @@ section{display:none}section.on{display:block}
 .cats button{border:2px solid #ffc9de;background:#fff6fa;border-radius:999px;padding:7px 12px;font:inherit;font-size:15px;color:#e0609a;cursor:pointer;min-height:40px}
 .cats button.on{background:var(--pink);color:#fff;border-color:var(--pink)}
 .cats button b{font-weight:400;font-size:11px;opacity:.8}
-.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;max-height:600px;overflow-y:auto;padding:2px}
-.opt{border:3px solid #ffe3ee;background:#fff9fc;border-radius:18px;padding:5px;font:inherit;font-size:13px;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;overflow-y:auto;padding:4px 8px 10px;flex:1;align-content:start;-webkit-overflow-scrolling:touch}
+.opt{border:3px solid #ffe3ee;background:#fff9fc;border-radius:16px;padding:4px;font:inherit;font-size:12px;line-height:1.2;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
 .opt .tw,.opt .th,.sw,.none{display:block}
-.opt .th{width:78px;height:78px;border-radius:12px;background:#fff3f8 center/contain no-repeat}
+.opt .tw{width:100%;display:flex;justify-content:center}
+.opt .th{width:100%;height:auto;aspect-ratio:1;border-radius:12px;background:#fff3f8 center/contain no-repeat}
 .opt.on{border-color:var(--pink);background:#fff0f6;box-shadow:0 0 0 3px #ffd3e5}
 .sw{width:42px;height:42px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #ffc9de;margin:8px 0}
 .none{width:78px;height:78px;display:grid;place-items:center;font-size:30px;color:#ffb6d3}
@@ -85,22 +107,22 @@ footer{text-align:center;font-size:14px;color:#e0609a;padding:10px 0 26px}
  <div class="logo">GAL♡STEP <small>나만의 갸루</small></div>
  <nav>
   <button data-s="dress" class="on">👗 꾸미기</button>
-  <button data-s="manner">💅 오늘의 포즈</button>
-  <button data-s="game">🎮 갸루 스텝</button>
+  <button data-s="manner">💅 포즈</button>
+  <button data-s="game">🎮 게임</button>
+  <button data-s="rank">🏆 랭킹</button>
  </nav>
 </header>
 <main>
  <section id="dress" class="on">
-  <div class="dressWrap">
-   <div class="card">
+  <div class="card dressCard">
+   <div class="stage">
     <canvas id="pv"></canvas>
-    <div class="nameRow"><span>이름</span><input id="gname" maxlength="12"></div>
-    <div class="btnRow"><button class="btn sub" id="rand">🎲 랜덤</button><button class="btn gold" id="done">✨ 완성!</button></div>
+    <div class="side l" id="catsL"></div><div class="side r" id="catsR"></div>
+    <div class="pop" id="pop"><div class="popHead"><span id="popT"></span><button id="popX" aria-label="닫기">✕</button></div><div class="opts" id="opts"></div></div>
    </div>
-   <div class="card">
-    <div class="cats" id="cats"></div>
-    <div class="opts" id="opts"></div>
-   </div>
+   <div class="nameRow"><span>이름</span><input id="gname" maxlength="12"><button class="btn" id="save" style="padding:8px 12px">💾 저장</button></div>
+   <div class="btnRow"><button class="btn sub" id="rand">🎲 랜덤</button><button class="btn gold" id="done">✨ 완성!</button></div>
+   <div class="saved" id="saved"></div>
   </div>
  </section>
 
@@ -126,6 +148,15 @@ footer{text-align:center;font-size:14px;color:#e0609a;padding:10px 0 26px}
    <button class="btn gold" id="mdone">따라 했어요! 스티커 받기</button>
    <div class="stamps" id="stamps"></div>
    <p style="font-size:14px;margin:10px 0 0;color:#e0609a">내일은 새로운 포즈가 열려요! (모두 <span id="ltot"></span>가지)</p>
+  </div>
+ </section>
+
+ <section id="rank">
+  <div class="card">
+   <h2>🏆 갸루 스텝 랭킹</h2>
+   <p style="margin:0 0 12px;font-size:14px;color:#c07a9a">이름마다 가장 높은 점수로 줄을 세워요. (이 폰에서 한 기록)</p>
+   <div id="rankList"></div>
+   <button class="btn gold" id="goGame" style="width:100%;margin-top:6px">🎮 도전하러 가기</button>
   </div>
  </section>
 
@@ -165,8 +196,8 @@ const HAIRC=[['orig','원래 핑크',null],['#d9708f|#ffb3cf|#fff0f6','베이비
  .map(([v,n])=>[v,n]);
 const SKIN=[['base','기본 피부',[1,1,1]],['fair','뽀얀',[1,1.025,1.04]],['peach','살구',[.98,.93,.86]],['tan','태닝',[.9,.8,.7]],['brown','갈색',[.8,.67,.56]]];
 let MAN=null,CATS=[],gal={},galName=LS.get('name','러블리 갸루'),isDone=LS.get('done',false);
-const ORDER=['shoes','outfit','makeup','eyes','lips','hair','hat'];
-const CATDEF=[['outfit','옷',0],['hair','헤어',0],['hairColor','머리색',1],['hat','모자',1],['shoes','신발',1],['makeup','화장',1],['eyes','눈',1],['lips','입',1],['skin','피부',0]];
+const ORDER=['shoes','outfit','makeup','eyes','lips','hair','acc','hat'];
+const CATDEF=[['outfit','옷',0,'👗'],['hair','헤어',0,'💇‍♀️'],['hairColor','머리색',1,'🎨'],['hat','모자',1,'🎀'],['acc','액세',1,'💍'],['eyes','눈',1,'👀'],['lips','입',1,'💋'],['makeup','화장',1,'💄'],['shoes','신발',1,'👠'],['skin','피부',0,'🌸']];
 
 /* ================= 이미지 로딩·색 바꾸기 ================= */
 const IMG={},PROC={};
@@ -260,14 +291,21 @@ function renderPreview(t){
  pastelBg(c,w,h,t);
  c.font=`${Math.round(w*.17)}px Jua,sans-serif`;c.textAlign='center';c.fillStyle='rgba(255,255,255,.75)';c.fillText('GALS',w/2,h*.42);
  c.fillStyle='rgba(255,255,255,.8)';ell(c,w/2,h*.955,w*.22,h*.02);c.fill();
- drawDoll(c,curDoll,w/2,h*.955+Math.sin(t*2)*1.5,h*.86,{rot:Math.sin(t*1.6)*.012});
- c.font=`${Math.round(w*.072)}px Jua,sans-serif`;c.lineWidth=5;c.strokeStyle='#fff';c.fillStyle='#ff6fae';
- c.strokeText('♡ '+galName+' ♡',w/2,h*.07);c.fillText('♡ '+galName+' ♡',w/2,h*.07);
+ const tx=popSide==='r'?w*.24:popSide==='l'?w*.76:w/2;dollS=(dollS||1)+((popSide?.78:1)-(dollS||1))*.18;dollX=dollX==null?tx:dollX+(tx-dollX)*.18;
+ drawDoll(c,curDoll,dollX,h*.955+Math.sin(t*2)*1.5,Math.min(h*.8,w*1.15)*dollS,{rot:Math.sin(t*1.6)*.012});
+ c.font=`${Math.round(Math.min(26,w*.07))}px Jua,sans-serif`;c.lineWidth=5;c.strokeStyle='#fff';c.fillStyle='#ff6fae';
+ c.strokeText('♡ '+galName+' ♡',w/2,32);c.fillText('♡ '+galName+' ♡',w/2,32);
 }
+let popSide='',dollX=null,dollS=1;
 function buildCats(){
- $('#cats').innerHTML=CATS.map((c,i)=>`<button class="${i===curCat?'on':''}" data-i="${i}">${c.n} <b>${c.o.filter(o=>o[0]!=='none').length}</b></button>`).join('');
- $$('#cats button').forEach(b=>b.onclick=()=>{curCat=+b.dataset.i;buildCats();buildOpts()});
+ const half=Math.ceil(CATS.length/2),btn=(c,i)=>`<button class="${popSide&&i===curCat?'on':''}" data-i="${i}"><i>${c.ic}</i>${c.n}</button>`;
+ $('#catsL').innerHTML=CATS.slice(0,half).map((c,i)=>btn(c,i)).join('');
+ $('#catsR').innerHTML=CATS.slice(half).map((c,i)=>btn(c,i+half)).join('');
+ $$('.side button').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(popSide&&curCat===i){closePop();return}
+  curCat=i;popSide=i<half?'l':'r';const P=$('#pop');P.className='pop '+popSide;void P.offsetWidth;P.classList.add('on');$('#popT').textContent=CATS[i].ic+' '+CATS[i].n;buildCats();buildOpts()});
 }
+function closePop(){popSide='';$('#pop').classList.remove('on');buildCats()}
+$('#popX').onclick=closePop;
 async function thumb(C,v,el){
  if(C.k==='hairColor'){const[a,b,e]=v==='orig'?['#e07aa0','#ffb6d0','#fff']:v.split('|');el.innerHTML=`<span class="sw" style="background:linear-gradient(135deg,${e},${b} 45%,${a})"></span>`;return}
  if(C.k==='skin'){const m=SKIN.find(s=>s[0]===v)[2];el.innerHTML=`<span class="sw" style="background:rgb(${255*m[0]|0},${226*m[1]|0},${210*m[2]|0})"></span>`;return}
@@ -288,7 +326,19 @@ function buildOpts(){
 }
 $('#gname').value=galName;
 $('#gname').oninput=e=>{galName=e.target.value.trim()||'러블리 갸루';LS.set('name',galName)};
-$('#rand').onclick=()=>{for(const c of CATS){const o=c.o.filter(x=>x[0]!=='none'||Math.random()<.2);gal[c.k]=o[Math.floor(Math.random()*o.length)][0]}LS.set('cfg',gal);buildOpts();refreshDoll();toast('🎲 새로운 갸루 등장!')};
+const NAMES=['모모','유이','리리카','아게아게 미키','키라키라 루나','츄츄','하루','핑크 레이나','마시로','노아','미유','캔디 사라','뽀용 리나','에리카','스위트 코코','유메','냥냥 미미','하나','티아라 세나','러블리 아오이','반짝 히카리','마롱','피치 치코','젤리 유나','허니 메이'];
+const setName=n=>{galName=n;$('#gname').value=n;LS.set('name',n)};
+$('#rand').onclick=()=>{for(const c of CATS){const o=c.o.filter(x=>x[0]!=='none'||Math.random()<.2);gal[c.k]=o[Math.floor(Math.random()*o.length)][0]}
+ setName(NAMES[Math.floor(Math.random()*NAMES.length)]);LS.set('cfg',gal);if(popSide)buildOpts();refreshDoll();toast('🎲 새로운 갸루 등장!')};
+// 내 갸루 저장: 이름 + 꾸민 모습
+function buildSaved(){
+ const L=LS.get('saved',[]);
+ $('#saved').innerHTML=L.length?'💾 내 갸루: '+L.map((x,i)=>`<span class="chip"><button data-i="${i}">${x.n.replace(/[<>&]/g,'')}</button><button data-del="${i}" aria-label="지우기">✕</button></span>`).join(''):'';
+ $$('#saved button[data-i]').forEach(b=>b.onclick=()=>{const x=LS.get('saved',[])[+b.dataset.i];Object.assign(gal,x.cfg);setName(x.n);LS.set('cfg',gal);if(popSide)buildOpts();refreshDoll();toast(`💖 ${x.n} 불러왔어요`)});
+ $$('#saved button[data-del]').forEach(b=>b.onclick=()=>{const L2=LS.get('saved',[]);const x=L2.splice(+b.dataset.del,1)[0];LS.set('saved',L2);buildSaved();toast(`${x.n} 지웠어요`)});
+}
+$('#save').onclick=()=>{const n=$('#gname').value.trim();if(!n){toast('이름을 먼저 지어줘! ✏️');$('#gname').focus();return}
+ setName(n);let L=LS.get('saved',[]).filter(x=>x.n!==n);L.unshift({n,cfg:Object.assign({},gal)});LS.set('saved',L.slice(0,12));buildSaved();toast(`💾 ${n} 저장 완료!`)};
 $('#done').onclick=()=>{isDone=true;LS.set('done',true);updateLocks();toast(`✨ ${galName} 완성! 오늘의 포즈를 배워봐요`);setTimeout(()=>show('manner'),600)};
 
 /* ================= 오늘의 포즈·애티튜드 ================= */
@@ -378,7 +428,20 @@ function land(pl){
   else{addText(P.x,P.y-130,PRAISE[Math.floor(Math.random()*PRAISE.length)]+' +10');burst(P.x,P.y,'#fff')}
  }
 }
-function gameOver(){G.state='over';G.overT=G.t;const b=LS.get('best',0);if(G.score>b){LS.set('best',G.score);G.newBest=true}}
+function gameOver(){G.state='over';G.overT=G.t;const b=LS.get('best',0);if(G.score>b){LS.set('best',G.score);G.newBest=true}
+ if(G.score>0){const R=LS.get('rank',{}),d=new Date(),cur=R[galName];
+  if(!cur||G.score>cur.s){R[galName]={s:G.score,cfg:Object.assign({},gal),d:`${d.getMonth()+1}/${d.getDate()}`};LS.set('rank',R)}}
+ const list=rankList();G.rankNo=list.findIndex(x=>x.n===galName)+1;}
+function rankList(){const R=LS.get('rank',{});return Object.entries(R).map(([n,v])=>Object.assign({n},v)).sort((a,b)=>b.s-a.s)}
+async function buildRank(){
+ const L=rankList();
+ if(!L.length){$('#rankList').innerHTML='<p style="text-align:center;font-size:18px;color:#e0609a;padding:20px 0">아직 기록이 없어요!<br>게임하고 1등 해보자 ✨</p>';return}
+ const medal=['🥇','🥈','🥉'];
+ $('#rankList').innerHTML=L.slice(0,20).map((x,i)=>`<div class="rankRow ${x.n===galName?'me':''}"><div class="no">${medal[i]||i+1}</div><div class="face" data-i="${i}"></div><div class="nm">${x.n.replace(/[<>&]/g,'')}<small>${x.d}</small></div><div class="sc">${x.s}</div></div>`).join('');
+ for(const el of $$('#rankList .face')){const x=L[+el.dataset.i];const g=Object.assign({},gal,x.cfg);
+  const d=await composeDoll(g);const c=mkc(120,120);c.getContext('2d').drawImage(d,136,40,240,240,0,0,120,120);el.style.backgroundImage=`url(${c.toDataURL()})`}
+}
+$('#goGame').onclick=()=>show('game');
 function updateGame(dt){
  G.t+=dt;const P=G.player;
  if(G.state==='play'){
@@ -493,6 +556,7 @@ function overlay(c){
   c.fillText('앗! 떨어졌다 피엔🥺',GW/2,by+46);c.fillStyle='#a0577a';c.font='21px Jua,sans-serif';
   c.fillText(`점수 ${G.score}  ·  별 ${G.stars_}개`,GW/2,by+88);
   if(G.newBest){c.fillStyle='#e0a000';c.fillText('✨ 최고 기록 갱신! 마지 야바이! ✨',GW/2,by+120)}
+  else if(G.rankNo){c.fillStyle='#e0a000';c.fillText(`🏆 ${galName} 랭킹 ${G.rankNo}위!`,GW/2,by+120)}
   c.fillStyle='#b48cff';c.font='18px Jua,sans-serif';c.fillText('버튼을 누르면 다시 시작!',GW/2,by+166);
  }
 }
@@ -510,7 +574,7 @@ function updateLocks(){$$('nav button').forEach(b=>{const l=!isDone&&b.dataset.s
 function show(s){
  if(s!=='dress'&&!isDone){toast('먼저 나만의 갸루를 완성해줘! ✨');return}
  document.body.classList.toggle('gameMode',s==='game');cur=s;$$('section').forEach(x=>x.classList.toggle('on',x.id===s));$$('nav button').forEach(b=>b.classList.toggle('on',b.dataset.s===s));
- if(s==='manner')buildManner();if(s==='game')newGame();window.scrollTo(0,0);
+ if(s==='manner')buildManner();if(s==='rank')buildRank();if(s!=='dress'&&popSide)closePop();if(s==='game')newGame();window.scrollTo(0,0);
 }
 $$('nav button').forEach(b=>b.onclick=()=>show(b.dataset.s));
 let last=performance.now(),T=0;
@@ -527,19 +591,19 @@ async function init(){
   const runs=y=>{let n=0,prev=false;for(let xx=0;xx<DW;xx++){const on=p[(y*DW+xx)*4+3]>128;if(on&&!prev)n++;prev=on}return n};
   let y=FOOT-30;while(y>DH*.5&&runs(y)===2)y--;HIP=y+10;}
  const L=(k)=>Object.entries(MAN[k]||{}).map(([id,v])=>[id,v.ko]);
- for(const[k,n,optional]of CATDEF){
+ for(const[k,n,optional,ic]of CATDEF){
   let o;if(k==='hairColor')o=HAIRC;else if(k==='skin')o=SKIN.map(s=>[s[0],s[1]]);else o=L(k);
   if(!o.length)continue;
   if(optional&&k!=='hairColor')o=[['none',k==='shoes'?'맨발':k==='hat'?'없음':'기본'],...o];
-  CATS.push({k,n,o});
+  CATS.push({k,n,o,ic});
  }
  const saved=LS.get('cfg',{});
  for(const c of CATS){const ids=c.o.map(o=>o[0]);gal[c.k]=ids.includes(saved[c.k])?saved[c.k]:(c.k==='hat'?(ids.includes('ribbon')?'ribbon':ids[0]):c.k==='shoes'?(ids[1]||ids[0]):ids[0])}
  for(const k of['makeup','eyes','lips'])if(!gal[k])gal[k]='none';
- buildCats();buildOpts();updateLocks();newGame();await refreshDoll();
+ buildCats();buildSaved();updateLocks();newGame();await refreshDoll();
  $('#loading').remove();requestAnimationFrame(loop);
 }
-window.__gal={get G(){return G},press,release,updateGame,newGame,show,get gal(){return gal},refreshDoll};
+window.__gal={get dollX(){return dollX},get popSide(){return popSide},get G(){return G},press,release,updateGame,newGame,show,get gal(){return gal},refreshDoll};
 init();
 }
 </script>

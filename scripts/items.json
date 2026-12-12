@@ -1,1094 +1,1234 @@
 [
-{
-"cat": "outfit",
-"id": "school_knit",
-"ko": "니트 가디건 교복",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a cream cable-knit cardigan with long sleeves, white blouse, pink ribbon bow and pink plaid pleated mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "school_pink",
-"ko": "핑크 블레이저 교복",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pastel pink blazer school uniform with white blouse, red ribbon and pink plaid pleated mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "sailor",
-"ko": "세일러복",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a white sailor school uniform with navy collar, red scarf bow and navy pleated mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "leopard_dress",
-"ko": "핑크 호피 원피스",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pastel pink leopard-print mini dress. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "leopard_set",
-"ko": "호피 크롭 세트",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pink leopard-print crop top and matching fluffy pink mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "crop_denim",
-"ko": "크롭티+데님",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a hot pink crop t-shirt with a white heart print and a light-blue denim mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "offshoulder",
-"ko": "오프숄더 프릴",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pastel pink off-shoulder frilly blouse and a white tiered frill mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "milk_dress",
-"ko": "딸기우유 원피스",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a strawberry-milk pink dress with white polka dots, puff sleeves and a white collar. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "cat_hoodie",
-"ko": "냥냥 후디",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with an oversized pastel pink hoodie with cat ears on the lowered hood and a white pleated mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "fur_jacket",
-"ko": "퍼 재킷",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a cropped pink faux-fur jacket over a white tank top and a black mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "lavender_frill",
-"ko": "라벤더 프릴 드레스",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a lavender frilly lolita-style dress with white lace and ribbons. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "tennis",
-"ko": "테니스 룩",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a white tennis polo shirt with pink stripes and a white pleated tennis skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "cherry_dress",
-"ko": "체리 원피스",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a cream dress with a cute cherry print and a red ribbon at the collar. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "jersey",
-"ko": "핑크 트레이닝",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pastel pink track jacket and matching track shorts with white stripes. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "party",
-"ko": "반짝 파티 드레스",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a sparkly lilac sequin party mini dress. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "overall",
-"ko": "데님 멜빵",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with denim overall shorts over a pink and white striped t-shirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "apron",
-"ko": "리본 에이프런",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pink dress with a white frilly apron and a big bow. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "star_hoodie",
-"ko": "별 후디",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a lavender hoodie with yellow star prints and light denim shorts. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "knit_vest",
-"ko": "니트 조끼 교복",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pink argyle knit vest over a white shirt with a brown plaid pleated mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "outfit",
-"id": "yukata",
-"ko": "유카타",
-"ref": "mannequin",
-"prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pastel pink floral yukata with a big white obi bow, knee length. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
-},
-{
-"cat": "hair",
-"id": "twin_curl",
-"ko": "트윈 컬",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her fluffy curly twin tails reaching the waist with soft bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "long_wave",
-"ko": "롱 웨이브",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her long wavy hair reaching the waist with soft bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "hime",
-"ko": "히메컷",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her straight long hime-cut hair with blunt bangs and chin-length side locks, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "high_pony",
-"ko": "하이 포니",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her a high curly ponytail with side-swept bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "side_pony",
-"ko": "사이드 포니",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her a big fluffy side ponytail on her left with bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "bob",
-"ko": "단발 보브",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her a short rounded bob with blunt bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "dango",
-"ko": "당고 머리",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her two round odango buns on top with loose face-framing strands and bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "half_up",
-"ko": "하프 업",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her long wavy hair with a small half-up bun and bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "braids",
-"ko": "양갈래 땋기",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her two long braids over the shoulders with bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "drill",
-"ko": "드릴 트윈",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her long drill ringlet twin tails with bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "low_twin",
-"ko": "로우 트윈",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her low straight twin tails at the neck with blunt bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "short_fluffy",
-"ko": "숏 뽀글",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her short fluffy layered hair with bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "wolf",
-"ko": "울프컷",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her a medium layered wolf cut with wispy bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "messy_bun",
-"ko": "똥머리",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her a big high messy bun with face-framing strands, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "cat_buns",
-"ko": "고양이 번",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her two small buns shaped like cat ears with long hair down and bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "long_straight",
-"ko": "스트레이트 롱",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her long straight hair with a center part, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "curly_perm",
-"ko": "뽀글 펌",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her voluminous curly perm hair at shoulder length with bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "space_twin",
-"ko": "짧은 트윈",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her short fluffy high twin tails with bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "crown_braid",
-"ko": "왕관 땋기",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her long wavy hair with a braided crown and bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hair",
-"id": "shoulder_wave",
-"ko": "어깨 웨이브",
-"ref": "mannequin",
-"prompt": "Change ONLY the head: remove the green swim cap and give her shoulder-length wavy hair with side-swept bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
-},
-{
-"cat": "hat",
-"id": "ribbon",
-"ko": "왕리본",
-"ref": "base",
-"prompt": "Add ONLY a big pastel pink satin ribbon bow on top on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "leo_ribbon",
-"ko": "호피 리본",
-"ref": "base",
-"prompt": "Add ONLY a big pink leopard-print ribbon bow on one side on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "double_ribbon",
-"ko": "더블 리본",
-"ref": "base",
-"prompt": "Add ONLY two pink ribbon bows, one on each side on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "cat_ears",
-"ko": "고양이 귀",
-"ref": "base",
-"prompt": "Add ONLY a white cat-ear headband with pink inner ears on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "bunny_ears",
-"ko": "토끼 귀",
-"ref": "base",
-"prompt": "Add ONLY a fluffy white bunny-ear headband on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "bear_ears",
-"ko": "곰 귀",
-"ref": "base",
-"prompt": "Add ONLY a round brown teddy-bear-ear headband on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "tiara",
-"ko": "티아라",
-"ref": "base",
-"prompt": "Add ONLY a small sparkly gold tiara with pink gems on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "crown",
-"ko": "미니 왕관",
-"ref": "base",
-"prompt": "Add ONLY a tiny tilted gold crown on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "heart_shades",
-"ko": "하트 선글라스",
-"ref": "base",
-"prompt": "Add ONLY pink heart-shaped sunglasses resting on top of the head on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "star_clips",
-"ko": "별 핀",
-"ref": "base",
-"prompt": "Add ONLY several colorful star hair clips on one side on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "heart_clips",
-"ko": "하트 핀",
-"ref": "base",
-"prompt": "Add ONLY several pink heart hair clips on one side on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "flower_crown",
-"ko": "꽃 머리띠",
-"ref": "base",
-"prompt": "Add ONLY a pastel flower crown on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "beret",
-"ko": "베레모",
-"ref": "base",
-"prompt": "Add ONLY a pastel pink beret on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "cap",
-"ko": "볼캡",
-"ref": "base",
-"prompt": "Add ONLY a pastel pink baseball cap with a small heart logo on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "beanie",
-"ko": "비니",
-"ref": "base",
-"prompt": "Add ONLY a cream knit beanie with a pink pompom on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "bucket",
-"ko": "버킷햇",
-"ref": "base",
-"prompt": "Add ONLY a lavender bucket hat on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "halo",
-"ko": "천사 링",
-"ref": "base",
-"prompt": "Add ONLY a glowing golden angel halo floating above the head on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "devil",
-"ko": "꼬마 악마",
-"ref": "base",
-"prompt": "Add ONLY small cute pink devil horns on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "pearl_band",
-"ko": "진주 머리띠",
-"ref": "base",
-"prompt": "Add ONLY a white pearl headband on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "hat",
-"id": "sailor_hat",
-"ko": "세일러 모자",
-"ref": "base",
-"prompt": "Add ONLY a small white sailor hat with a navy ribbon on her head. Do not change the hair, face, clothes or anything else."
-},
-{
-"cat": "shoes",
-"id": "loose_loafer",
-"ko": "루즈삭스+로퍼",
-"ref": "mannequin",
-"prompt": "Add ONLY white slouchy loose socks and brown loafers on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "pink_sneaker",
-"ko": "핑크 스니커즈",
-"ref": "mannequin",
-"prompt": "Add ONLY pink chunky platform sneakers with short white socks on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "mary_black",
-"ko": "니삭스+메리제인",
-"ref": "mannequin",
-"prompt": "Add ONLY white knee-high socks and black mary jane shoes on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "leo_boots",
-"ko": "호피 부츠",
-"ref": "mannequin",
-"prompt": "Add ONLY pink leopard-print ankle boots on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "white_boots",
-"ko": "흰 통굽 부츠",
-"ref": "mannequin",
-"prompt": "Add ONLY white platform knee boots on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "frill_pink",
-"ko": "프릴 양말+핑크 구두",
-"ref": "mannequin",
-"prompt": "Add ONLY white frilly ankle socks and pink mary jane shoes on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "rain_boots",
-"ko": "레인부츠",
-"ref": "mannequin",
-"prompt": "Add ONLY pastel pink rain boots on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "gold_sandal",
-"ko": "골드 샌들",
-"ref": "mannequin",
-"prompt": "Add ONLY gold platform sandals on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "stripe_socks",
-"ko": "줄무늬 니삭스",
-"ref": "mannequin",
-"prompt": "Add ONLY pink-and-white striped knee socks and white sneakers on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "lav_boots",
-"ko": "라벤더 부츠",
-"ref": "mannequin",
-"prompt": "Add ONLY lavender lace-up ankle boots on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "red_mary",
-"ko": "빨간 메리제인",
-"ref": "mannequin",
-"prompt": "Add ONLY cherry red mary jane shoes with white socks on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "slippers",
-"ko": "뽀송 슬리퍼",
-"ref": "mannequin",
-"prompt": "Add ONLY fluffy pink bunny slippers on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "thigh_socks",
-"ko": "허벅지 양말",
-"ref": "mannequin",
-"prompt": "Add ONLY white thigh-high socks and pink strap shoes on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "heart_platform",
-"ko": "하트 통굽",
-"ref": "mannequin",
-"prompt": "Add ONLY pink platform shoes with heart buckles on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "ballet",
-"ko": "리본 플랫",
-"ref": "mannequin",
-"prompt": "Add ONLY pale pink ballet flats with ribbons tied around the ankles on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "cowboy",
-"ko": "핑크 웨스턴 부츠",
-"ref": "mannequin",
-"prompt": "Add ONLY pink cowboy boots with star stitching on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "wing_sneaker",
-"ko": "날개 스니커즈",
-"ref": "mannequin",
-"prompt": "Add ONLY white sneakers with small angel wings on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "loose_platform",
-"ko": "루즈삭스+통굽",
-"ref": "mannequin",
-"prompt": "Add ONLY white loose socks and pink platform loafers on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "lace_socks",
-"ko": "레이스 양말",
-"ref": "mannequin",
-"prompt": "Add ONLY white lace socks and cream strap shoes on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "shoes",
-"id": "jelly",
-"ko": "젤리 슈즈",
-"ref": "mannequin",
-"prompt": "Add ONLY glittery transparent pink jelly shoes on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "blush_pon",
-"ko": "볼터치 팡팡",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to strong round pink blush with tiny white highlight lines. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "heart_sticker",
-"ko": "하트 스티커",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to a small pink heart sticker under the right eye and soft blush. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "star_glitter",
-"ko": "별빛 글리터",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to sparkly glitter under the eyes with tiny star stickers. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "teary",
-"ko": "울먹 메이크업",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to soft red under-eye blush (teary look). Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "white_shadow",
-"ko": "화이트 섀도",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to white shimmery eyeshadow and white under-eye highlight. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "peach",
-"ko": "피치",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to peach orange blush and peach eyeshadow. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "lavender",
-"ko": "라벤더",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to lavender eyeshadow and lavender blush. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "freckles",
-"ko": "주근깨",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to light cute freckles across the nose and cheeks with soft blush. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "bandage",
-"ko": "반창고 포인트",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to a cute pink bandage sticker on the cheek and blush. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "gem",
-"ko": "보석 스티커",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to tiny gem stickers near the outer eye corners. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "ribbon_sticker",
-"ko": "리본 스티커",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to a tiny pink ribbon sticker on the cheek. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "moon_star",
-"ko": "달별 스티커",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to a tiny moon sticker and star sticker near the eyes. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "rainbow",
-"ko": "무지개 섀도",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to soft pastel rainbow eyeshadow. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "coral",
-"ko": "코랄",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to vivid coral blush and coral eyeshadow. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "pearl",
-"ko": "펄 하이라이트",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to pearly shimmer highlight on cheeks and nose. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "cat_liner",
-"ko": "고양이 아이라인",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to winged cat eyeliner and soft blush. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "pink_shadow",
-"ko": "핑크 섀도",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to pink eyeshadow with glittery lower lash line. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "nose_blush",
-"ko": "코끝 블러셔",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to blush across the nose and cheeks (sunburnt cute look). Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "heart_blush",
-"ko": "하트 볼터치",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to heart-shaped pink blush on both cheeks. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "makeup",
-"id": "princess",
-"ko": "프린세스 풀메",
-"ref": "mannequin",
-"prompt": "Change ONLY the face makeup to full glam: pink eyeshadow, winged liner, glitter and heart sticker. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "round_sparkle",
-"ko": "반짝 왕눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to round sparkling eyes with multiple star highlights. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "cat",
-"ko": "고양이눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to upturned cat-like eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "droopy",
-"ko": "처진눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to gentle droopy (tareme) eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "wink",
-"ko": "윙크",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to a playful wink with the right eye closed. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "smile_closed",
-"ko": "웃는 눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to happy closed smiling eyes (^ ^). Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "heart",
-"ko": "하트눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to eyes with pink heart-shaped highlights. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "star",
-"ko": "별눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to eyes with star-shaped pupils. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "blue",
-"ko": "블루 렌즈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to round eyes with light blue irises. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "purple",
-"ko": "퍼플 렌즈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to round eyes with lavender irises. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "mint",
-"ko": "민트 렌즈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to round eyes with mint green irises. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "honey",
-"ko": "허니 렌즈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to round eyes with honey gold irises. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "pink",
-"ko": "핑크 렌즈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to round eyes with bright pink irises. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "sleepy",
-"ko": "졸린 눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to sleepy half-closed eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "surprised",
-"ko": "깜짝 눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to wide surprised round eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "glossy",
-"ko": "촉촉눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to glossy watery eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "long_lash",
-"ko": "긴 속눈썹",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to eyes with very long fluttery lashes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "almond",
-"ko": "아몬드눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to elegant almond-shaped eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "determined",
-"ko": "자신만만 눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to confident slightly narrowed eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "teary",
-"ko": "글썽 눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to teary sparkling eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "eyes",
-"id": "gradient",
-"ko": "그라데이션 눈",
-"ref": "mannequin",
-"prompt": "Change ONLY the eyes to eyes with pink-to-purple gradient irises. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "open_smile",
-"ko": "활짝 웃음",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to a big happy open smile. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "small_smile",
-"ko": "살짝 미소",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to a small closed gentle smile. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "cat_mouth",
-"ko": "고양이 입",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to a cute cat mouth (ω shape). Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "pout",
-"ko": "뾰로통",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to a cute pout. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "kiss",
-"ko": "쪽",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to a kissy pucker. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "fang",
-"ko": "덧니 미소",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to an open smile with one tiny fang. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "tongue",
-"ko": "메롱",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to a playful smile sticking the tongue out. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "o_mouth",
-"ko": "오 입",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to a small round surprised O mouth. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "grin",
-"ko": "이 보이게 씩",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to a toothy grin. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "glossy_pink",
-"ko": "핑크 글로스",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to closed smile with glossy pink lips. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "cherry_red",
-"ko": "체리 립",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to closed smile with cherry red lips. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "nude",
-"ko": "누드 립",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to closed smile with soft nude lips. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "coral",
-"ko": "코랄 립",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to a smile with coral lips. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "heart_lips",
-"ko": "하트 입",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to heart-shaped glossy lips. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "laugh",
-"ko": "깔깔",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to a laughing wide open mouth. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "shy",
-"ko": "수줍은 입",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to a tiny shy wavy mouth. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "smirk",
-"ko": "씩 웃기",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to a confident one-sided smirk. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "wow",
-"ko": "우와",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to an excited open mouth. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "purple_gloss",
-"ko": "퍼플 글로스",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to closed smile with lavender gloss lips. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "lips",
-"id": "blush_lip",
-"ko": "그라데이션 립",
-"ref": "mannequin",
-"prompt": "Change ONLY the mouth and lips to gradient pink lips in a soft smile. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
-},
-{
-"cat": "pose",
-"id": "gpeace",
-"ko": "갸루 피스",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both hands making peace signs next to her cheeks, head tilted. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "hips",
-"ko": "모델 포즈",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both hands on her hips, confident model pose, chin up. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "heart",
-"ko": "양손 하트",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both hands forming a heart shape in front of her chest. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "cat",
-"ko": "냥냥 포즈",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both hands curled like cat paws near her chin, playful. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "winkpeace",
-"ko": "윙크 브이",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: winking and holding a sideways peace sign next to one eye. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "cheeks",
-"ko": "볼 감싸기",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both hands cupping her cheeks, eyes closed happily. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "kiss",
-"ko": "손키스",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: blowing a kiss with one hand, winking, a small heart floating. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "banzai",
-"ko": "텐아게 만세",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both arms raised high in joy, hands open. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "under",
-"ko": "턱 피스",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: a sideways peace sign under her chin, looking up cutely. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "hairflip",
-"ko": "머리 넘기기",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: one hand on hip, other hand flipping her hair, eyes closed confidently. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "fheart",
-"ko": "손가락 하트",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: making a Korean finger heart next to her cheek. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "chin",
-"ko": "턱 괴기",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both fists under her chin, listening with interest. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "bunny",
-"ko": "토끼 피스",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: two peace signs on top of her head like bunny ears. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "jazz",
-"ko": "반짝 손",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: arms spread to the sides with open sparkling jazz hands, excited. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "shy",
-"ko": "수줍 포즈",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: hands together in front of her skirt, head tilted shyly, blushing. Keep her cute and cheerful."
-},
-{
-"cat": "pose",
-"id": "stand",
-"ko": "원핸드 피스",
-"ref": "base",
-"prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: one hand making a peace sign by her cheek, other arm relaxed. Keep her cute and cheerful."
-}
+ {
+  "cat": "outfit",
+  "id": "school_knit",
+  "ko": "니트 가디건 교복",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a cream cable-knit cardigan with long sleeves, white blouse, pink ribbon bow and pink plaid pleated mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "school_pink",
+  "ko": "핑크 블레이저 교복",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pastel pink blazer school uniform with white blouse, red ribbon and pink plaid pleated mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "sailor",
+  "ko": "세일러복",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a white sailor school uniform with navy collar, red scarf bow and navy pleated mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "leopard_dress",
+  "ko": "핑크 호피 원피스",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pastel pink leopard-print mini dress. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "leopard_set",
+  "ko": "호피 크롭 세트",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pink leopard-print crop top and matching fluffy pink mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "crop_denim",
+  "ko": "크롭티+데님",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a hot pink crop t-shirt with a white heart print and a light-blue denim mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "offshoulder",
+  "ko": "오프숄더 프릴",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pastel pink off-shoulder frilly blouse and a white tiered frill mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "milk_dress",
+  "ko": "딸기우유 원피스",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a strawberry-milk pink dress with white polka dots, puff sleeves and a white collar. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "cat_hoodie",
+  "ko": "냥냥 후디",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with an oversized pastel pink hoodie with cat ears on the lowered hood and a white pleated mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "fur_jacket",
+  "ko": "퍼 재킷",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a cropped pink faux-fur jacket over a white tank top and a black mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "lavender_frill",
+  "ko": "라벤더 프릴 드레스",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a lavender frilly lolita-style dress with white lace and ribbons. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "tennis",
+  "ko": "테니스 룩",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a white tennis polo shirt with pink stripes and a white pleated tennis skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "cherry_dress",
+  "ko": "체리 원피스",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a cream dress with a cute cherry print and a red ribbon at the collar. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "jersey",
+  "ko": "핑크 트레이닝",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pastel pink track jacket and matching track shorts with white stripes. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "party",
+  "ko": "반짝 파티 드레스",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a sparkly lilac sequin party mini dress. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "overall",
+  "ko": "데님 멜빵",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with denim overall shorts over a pink and white striped t-shirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "apron",
+  "ko": "리본 에이프런",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pink dress with a white frilly apron and a big bow. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "star_hoodie",
+  "ko": "별 후디",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a lavender hoodie with yellow star prints and light denim shorts. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "knit_vest",
+  "ko": "니트 조끼 교복",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pink argyle knit vest over a white shirt with a brown plaid pleated mini skirt. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "outfit",
+  "id": "yukata",
+  "ko": "유카타",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the clothes: replace the green t-shirt and green shorts with a pastel pink floral yukata with a big white obi bow, knee length. No green clothing may remain anywhere. Keep the green swim cap, face, skin, arms, legs and bare feet exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "twin_curl",
+  "ko": "트윈 컬",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her fluffy curly twin tails reaching the waist with soft bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "long_wave",
+  "ko": "롱 웨이브",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her long wavy hair reaching the waist with soft bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "hime",
+  "ko": "히메컷",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her straight long hime-cut hair with blunt bangs and chin-length side locks, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "high_pony",
+  "ko": "하이 포니",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her a high curly ponytail with side-swept bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "side_pony",
+  "ko": "사이드 포니",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her a big fluffy side ponytail on her left with bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "bob",
+  "ko": "단발 보브",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her a short rounded bob with blunt bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "dango",
+  "ko": "당고 머리",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her two round odango buns on top with loose face-framing strands and bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "half_up",
+  "ko": "하프 업",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her long wavy hair with a small half-up bun and bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "braids",
+  "ko": "양갈래 땋기",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her two long braids over the shoulders with bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "drill",
+  "ko": "드릴 트윈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her long drill ringlet twin tails with bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "low_twin",
+  "ko": "로우 트윈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her low straight twin tails at the neck with blunt bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "short_fluffy",
+  "ko": "숏 뽀글",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her short fluffy layered hair with bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "wolf",
+  "ko": "울프컷",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her a medium layered wolf cut with wispy bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "messy_bun",
+  "ko": "똥머리",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her a big high messy bun with face-framing strands, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "cat_buns",
+  "ko": "고양이 번",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her two small buns shaped like cat ears with long hair down and bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "long_straight",
+  "ko": "스트레이트 롱",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her long straight hair with a center part, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "curly_perm",
+  "ko": "뽀글 펌",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her voluminous curly perm hair at shoulder length with bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "space_twin",
+  "ko": "짧은 트윈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her short fluffy high twin tails with bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "crown_braid",
+  "ko": "왕관 땋기",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her long wavy hair with a braided crown and bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hair",
+  "id": "shoulder_wave",
+  "ko": "어깨 웨이브",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the head: remove the green swim cap and give her shoulder-length wavy hair with side-swept bangs, all in the same soft light pink hair color. Keep the face, ears, green t-shirt, green shorts and body exactly identical."
+ },
+ {
+  "cat": "hat",
+  "id": "ribbon",
+  "ko": "왕리본",
+  "ref": "base",
+  "prompt": "Add ONLY a big pastel pink satin ribbon bow on top on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "leo_ribbon",
+  "ko": "호피 리본",
+  "ref": "base",
+  "prompt": "Add ONLY a big pink leopard-print ribbon bow on one side on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "double_ribbon",
+  "ko": "더블 리본",
+  "ref": "base",
+  "prompt": "Add ONLY two pink ribbon bows, one on each side on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "cat_ears",
+  "ko": "고양이 귀",
+  "ref": "base",
+  "prompt": "Add ONLY a white cat-ear headband with pink inner ears on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "bunny_ears",
+  "ko": "토끼 귀",
+  "ref": "base",
+  "prompt": "Add ONLY a fluffy white bunny-ear headband on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "bear_ears",
+  "ko": "곰 귀",
+  "ref": "base",
+  "prompt": "Add ONLY a round brown teddy-bear-ear headband on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "tiara",
+  "ko": "티아라",
+  "ref": "base",
+  "prompt": "Add ONLY a small sparkly gold tiara with pink gems on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "crown",
+  "ko": "미니 왕관",
+  "ref": "base",
+  "prompt": "Add ONLY a tiny tilted gold crown on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "heart_shades",
+  "ko": "하트 선글라스",
+  "ref": "base",
+  "prompt": "Add ONLY pink heart-shaped sunglasses resting on top of the head on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "star_clips",
+  "ko": "별 핀",
+  "ref": "base",
+  "prompt": "Add ONLY several colorful star hair clips on one side on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "heart_clips",
+  "ko": "하트 핀",
+  "ref": "base",
+  "prompt": "Add ONLY several pink heart hair clips on one side on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "flower_crown",
+  "ko": "꽃 머리띠",
+  "ref": "base",
+  "prompt": "Add ONLY a pastel flower crown on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "beret",
+  "ko": "베레모",
+  "ref": "base",
+  "prompt": "Add ONLY a pastel pink beret on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "cap",
+  "ko": "볼캡",
+  "ref": "base",
+  "prompt": "Add ONLY a pastel pink baseball cap with a small heart logo on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "beanie",
+  "ko": "비니",
+  "ref": "base",
+  "prompt": "Add ONLY a cream knit beanie with a pink pompom on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "bucket",
+  "ko": "버킷햇",
+  "ref": "base",
+  "prompt": "Add ONLY a lavender bucket hat on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "halo",
+  "ko": "천사 링",
+  "ref": "base",
+  "prompt": "Add ONLY a glowing golden angel halo floating above the head on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "devil",
+  "ko": "꼬마 악마",
+  "ref": "base",
+  "prompt": "Add ONLY small cute pink devil horns on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "pearl_band",
+  "ko": "진주 머리띠",
+  "ref": "base",
+  "prompt": "Add ONLY a white pearl headband on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "hat",
+  "id": "sailor_hat",
+  "ko": "세일러 모자",
+  "ref": "base",
+  "prompt": "Add ONLY a small white sailor hat with a navy ribbon on her head. Do not change the hair, face, clothes or anything else."
+ },
+ {
+  "cat": "shoes",
+  "id": "loose_loafer",
+  "ko": "루즈삭스+로퍼",
+  "ref": "mannequin",
+  "prompt": "Add ONLY white slouchy loose socks and brown loafers on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "pink_sneaker",
+  "ko": "핑크 스니커즈",
+  "ref": "mannequin",
+  "prompt": "Add ONLY pink chunky platform sneakers with short white socks on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "mary_black",
+  "ko": "니삭스+메리제인",
+  "ref": "mannequin",
+  "prompt": "Add ONLY white knee-high socks and black mary jane shoes on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "leo_boots",
+  "ko": "호피 부츠",
+  "ref": "mannequin",
+  "prompt": "Add ONLY pink leopard-print ankle boots on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "white_boots",
+  "ko": "흰 통굽 부츠",
+  "ref": "mannequin",
+  "prompt": "Add ONLY white platform knee boots on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "frill_pink",
+  "ko": "프릴 양말+핑크 구두",
+  "ref": "mannequin",
+  "prompt": "Add ONLY white frilly ankle socks and pink mary jane shoes on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "rain_boots",
+  "ko": "레인부츠",
+  "ref": "mannequin",
+  "prompt": "Add ONLY pastel pink rain boots on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "gold_sandal",
+  "ko": "골드 샌들",
+  "ref": "mannequin",
+  "prompt": "Add ONLY gold platform sandals on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "stripe_socks",
+  "ko": "줄무늬 니삭스",
+  "ref": "mannequin",
+  "prompt": "Add ONLY pink-and-white striped knee socks and white sneakers on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "lav_boots",
+  "ko": "라벤더 부츠",
+  "ref": "mannequin",
+  "prompt": "Add ONLY lavender lace-up ankle boots on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "red_mary",
+  "ko": "빨간 메리제인",
+  "ref": "mannequin",
+  "prompt": "Add ONLY cherry red mary jane shoes with white socks on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "slippers",
+  "ko": "뽀송 슬리퍼",
+  "ref": "mannequin",
+  "prompt": "Add ONLY fluffy pink bunny slippers on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "thigh_socks",
+  "ko": "허벅지 양말",
+  "ref": "mannequin",
+  "prompt": "Add ONLY white thigh-high socks and pink strap shoes on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "heart_platform",
+  "ko": "하트 통굽",
+  "ref": "mannequin",
+  "prompt": "Add ONLY pink platform shoes with heart buckles on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "ballet",
+  "ko": "리본 플랫",
+  "ref": "mannequin",
+  "prompt": "Add ONLY pale pink ballet flats with ribbons tied around the ankles on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "cowboy",
+  "ko": "핑크 웨스턴 부츠",
+  "ref": "mannequin",
+  "prompt": "Add ONLY pink cowboy boots with star stitching on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "wing_sneaker",
+  "ko": "날개 스니커즈",
+  "ref": "mannequin",
+  "prompt": "Add ONLY white sneakers with small angel wings on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "loose_platform",
+  "ko": "루즈삭스+통굽",
+  "ref": "mannequin",
+  "prompt": "Add ONLY white loose socks and pink platform loafers on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "lace_socks",
+  "ko": "레이스 양말",
+  "ref": "mannequin",
+  "prompt": "Add ONLY white lace socks and cream strap shoes on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "shoes",
+  "id": "jelly",
+  "ko": "젤리 슈즈",
+  "ref": "mannequin",
+  "prompt": "Add ONLY glittery transparent pink jelly shoes on her bare feet. Keep the legs' shape, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "blush_pon",
+  "ko": "볼터치 팡팡",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to strong round pink blush with tiny white highlight lines. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "heart_sticker",
+  "ko": "하트 스티커",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to a small pink heart sticker under the right eye and soft blush. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "star_glitter",
+  "ko": "별빛 글리터",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to sparkly glitter under the eyes with tiny star stickers. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "teary",
+  "ko": "울먹 메이크업",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to soft red under-eye blush (teary look). Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "white_shadow",
+  "ko": "화이트 섀도",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to white shimmery eyeshadow and white under-eye highlight. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "peach",
+  "ko": "피치",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to peach orange blush and peach eyeshadow. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "lavender",
+  "ko": "라벤더",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to lavender eyeshadow and lavender blush. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "freckles",
+  "ko": "주근깨",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to light cute freckles across the nose and cheeks with soft blush. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "bandage",
+  "ko": "반창고 포인트",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to a cute pink bandage sticker on the cheek and blush. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "gem",
+  "ko": "보석 스티커",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to tiny gem stickers near the outer eye corners. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "ribbon_sticker",
+  "ko": "리본 스티커",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to a tiny pink ribbon sticker on the cheek. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "moon_star",
+  "ko": "달별 스티커",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to a tiny moon sticker and star sticker near the eyes. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "rainbow",
+  "ko": "무지개 섀도",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to soft pastel rainbow eyeshadow. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "coral",
+  "ko": "코랄",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to vivid coral blush and coral eyeshadow. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "pearl",
+  "ko": "펄 하이라이트",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to pearly shimmer highlight on cheeks and nose. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "cat_liner",
+  "ko": "고양이 아이라인",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to winged cat eyeliner and soft blush. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "pink_shadow",
+  "ko": "핑크 섀도",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to pink eyeshadow with glittery lower lash line. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "nose_blush",
+  "ko": "코끝 블러셔",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to blush across the nose and cheeks (sunburnt cute look). Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "heart_blush",
+  "ko": "하트 볼터치",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to heart-shaped pink blush on both cheeks. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "makeup",
+  "id": "princess",
+  "ko": "프린세스 풀메",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the face makeup to full glam: pink eyeshadow, winged liner, glitter and heart sticker. Keep the eye shape, mouth, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "round_sparkle",
+  "ko": "반짝 왕눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to round sparkling eyes with multiple star highlights. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "cat",
+  "ko": "고양이눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to upturned cat-like eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "droopy",
+  "ko": "처진눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to gentle droopy (tareme) eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "wink",
+  "ko": "윙크",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to a playful wink with the right eye closed. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "smile_closed",
+  "ko": "웃는 눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to happy closed smiling eyes (^ ^). Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "heart",
+  "ko": "하트눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to eyes with pink heart-shaped highlights. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "star",
+  "ko": "별눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to eyes with star-shaped pupils. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "blue",
+  "ko": "블루 렌즈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to round eyes with light blue irises. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "purple",
+  "ko": "퍼플 렌즈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to round eyes with lavender irises. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "mint",
+  "ko": "민트 렌즈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to round eyes with mint green irises. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "honey",
+  "ko": "허니 렌즈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to round eyes with honey gold irises. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "pink",
+  "ko": "핑크 렌즈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to round eyes with bright pink irises. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "sleepy",
+  "ko": "졸린 눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to sleepy half-closed eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "surprised",
+  "ko": "깜짝 눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to wide surprised round eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "glossy",
+  "ko": "촉촉눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to glossy watery eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "long_lash",
+  "ko": "긴 속눈썹",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to eyes with very long fluttery lashes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "almond",
+  "ko": "아몬드눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to elegant almond-shaped eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "determined",
+  "ko": "자신만만 눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to confident slightly narrowed eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "teary",
+  "ko": "글썽 눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to teary sparkling eyes. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "eyes",
+  "id": "gradient",
+  "ko": "그라데이션 눈",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the eyes to eyes with pink-to-purple gradient irises. Keep the face shape, mouth, blush, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "open_smile",
+  "ko": "활짝 웃음",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to a big happy open smile. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "small_smile",
+  "ko": "살짝 미소",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to a small closed gentle smile. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "cat_mouth",
+  "ko": "고양이 입",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to a cute cat mouth (ω shape). Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "pout",
+  "ko": "뾰로통",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to a cute pout. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "kiss",
+  "ko": "쪽",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to a kissy pucker. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "fang",
+  "ko": "덧니 미소",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to an open smile with one tiny fang. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "tongue",
+  "ko": "메롱",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to a playful smile sticking the tongue out. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "o_mouth",
+  "ko": "오 입",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to a small round surprised O mouth. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "grin",
+  "ko": "이 보이게 씩",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to a toothy grin. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "glossy_pink",
+  "ko": "핑크 글로스",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to closed smile with glossy pink lips. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "cherry_red",
+  "ko": "체리 립",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to closed smile with cherry red lips. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "nude",
+  "ko": "누드 립",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to closed smile with soft nude lips. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "coral",
+  "ko": "코랄 립",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to a smile with coral lips. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "heart_lips",
+  "ko": "하트 입",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to heart-shaped glossy lips. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "laugh",
+  "ko": "깔깔",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to a laughing wide open mouth. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "shy",
+  "ko": "수줍은 입",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to a tiny shy wavy mouth. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "smirk",
+  "ko": "씩 웃기",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to a confident one-sided smirk. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "wow",
+  "ko": "우와",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to an excited open mouth. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "purple_gloss",
+  "ko": "퍼플 글로스",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to closed smile with lavender gloss lips. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "lips",
+  "id": "blush_lip",
+  "ko": "그라데이션 립",
+  "ref": "mannequin",
+  "prompt": "Change ONLY the mouth and lips to gradient pink lips in a soft smile. Keep the eyes, face shape, green swim cap, green clothes and everything else exactly identical."
+ },
+ {
+  "cat": "pose",
+  "id": "gpeace",
+  "ko": "갸루 피스",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both hands making peace signs next to her cheeks, head tilted. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "hips",
+  "ko": "모델 포즈",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both hands on her hips, confident model pose, chin up. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "heart",
+  "ko": "양손 하트",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both hands forming a heart shape in front of her chest. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "cat",
+  "ko": "냥냥 포즈",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both hands curled like cat paws near her chin, playful. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "winkpeace",
+  "ko": "윙크 브이",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: winking and holding a sideways peace sign next to one eye. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "cheeks",
+  "ko": "볼 감싸기",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both hands cupping her cheeks, eyes closed happily. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "kiss",
+  "ko": "손키스",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: blowing a kiss with one hand, winking, a small heart floating. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "banzai",
+  "ko": "텐아게 만세",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both arms raised high in joy, hands open. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "under",
+  "ko": "턱 피스",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: a sideways peace sign under her chin, looking up cutely. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "hairflip",
+  "ko": "머리 넘기기",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: one hand on hip, other hand flipping her hair, eyes closed confidently. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "fheart",
+  "ko": "손가락 하트",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: making a Korean finger heart next to her cheek. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "chin",
+  "ko": "턱 괴기",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: both fists under her chin, listening with interest. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "bunny",
+  "ko": "토끼 피스",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: two peace signs on top of her head like bunny ears. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "jazz",
+  "ko": "반짝 손",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: arms spread to the sides with open sparkling jazz hands, excited. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "shy",
+  "ko": "수줍 포즈",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: hands together in front of her skirt, head tilted shyly, blushing. Keep her cute and cheerful."
+ },
+ {
+  "cat": "pose",
+  "id": "stand",
+  "ko": "원핸드 피스",
+  "ref": "base",
+  "prompt": "Redraw the same character (same face, same pink bob hair, same white t-shirt and shorts, same art style, white background), full body, now doing this pose: one hand making a peace sign by her cheek, other arm relaxed. Keep her cute and cheerful."
+ },
+ {
+  "cat": "acc",
+  "id": "heart_choker",
+  "ko": "하트 초커",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a black velvet choker with a small pink heart charm on her neck. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "pearl_necklace",
+  "ko": "진주 목걸이",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a dainty white pearl necklace on her neck. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "gold_chain",
+  "ko": "금 체인 목걸이",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a shiny thin gold chain necklace with a small star pendant on her neck. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "hoop_earrings",
+  "ko": "링 귀걸이",
+  "ref": "mannequin",
+  "prompt": "Add ONLY big shiny gold hoop earrings on both ears. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "heart_earrings",
+  "ko": "하트 귀걸이",
+  "ref": "mannequin",
+  "prompt": "Add ONLY dangling pink heart earrings on both ears. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "star_earrings",
+  "ko": "별 귀걸이",
+  "ref": "mannequin",
+  "prompt": "Add ONLY dangling yellow star earrings on both ears. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "heart_bag",
+  "ko": "하트 가방",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a small pink heart-shaped shoulder bag with a thin strap crossing her body, the bag resting at her hip. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "phone_charm",
+  "ko": "폰 + 스트랩",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a pink smartphone with cute dangling charm straps held in her right hand at her side. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "bracelets",
+  "ko": "팔찌 레이어드",
+  "ref": "mannequin",
+  "prompt": "Add ONLY several colorful beaded bracelets stacked on both wrists. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "scrunchie",
+  "ko": "손목 슈슈",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a fluffy pastel pink scrunchie on her left wrist. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "ribbon_choker",
+  "ko": "리본 초커",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a white lace choker with a small pink ribbon bow on her neck. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "bear_bag",
+  "ko": "곰돌이 가방",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a small fluffy brown teddy bear shaped bag held in her left hand at her side. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "lollipop",
+  "ko": "막대사탕",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a big rainbow swirl lollipop held in her right hand at her side. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "heart_wand",
+  "ko": "하트 요술봉",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a sparkly pink magical girl heart wand held in her right hand at her side. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "bunny_plush",
+  "ko": "토끼 인형",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a small white bunny plushie held in her left hand at her side. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "butterfly_necklace",
+  "ko": "나비 목걸이",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a delicate silver necklace with a lavender butterfly pendant on her neck. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "neck_scarf",
+  "ko": "미니 스카프",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a small pink polka dot scarf tied at the side of her neck. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "fur_muffler",
+  "ko": "퍼 머플러",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a fluffy white faux fur muffler around her neck. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "nail_art",
+  "ko": "반짝 네일",
+  "ref": "mannequin",
+  "prompt": "Add ONLY long glittery pink gyaru nails with tiny rhinestones on all fingers. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ },
+ {
+  "cat": "acc",
+  "id": "bubble_tea",
+  "ko": "버블티",
+  "ref": "mannequin",
+  "prompt": "Add ONLY a cup of pink strawberry bubble tea with a wide straw held in her right hand at her side. Keep the body shape, the arm and hand pose, the green clothes, the green swim cap, the face and everything else exactly identical."
+ }
 ]
