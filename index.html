@@ -442,7 +442,7 @@ const gcv=$('#gcv'),gx=gcv.getContext('2d');const GH=400;let GW=700;
 const SIGNS=['GALS','♡','KAWAII','AGE↑','✦','NAIL','LOVE','PURI'];
 const STARC=['#ffd36b','#ff8cc0','#8fd0ff','#c9a2ff','#8fe8c8'];
 const PRAISE=['나이스~!','아게아게↑','마지 대박!','카와이~♡','야바이!','굿굿!'];
-let G;
+let G;const LANDM=11;
 function newGame(){
  G={theme:0,prevTheme:null,themeT:1,banner:null,state:'ready',plats:[{x:-60,y:290,w:340,id:0}],stars:[],fx:[],texts:[],camX:0,score:0,stars_:0,charge:0,holding:false,lastId:0,t:0,overT:0};
  G.player={x:120,y:290,vx:0,vy:0,air:false,sq:0,land:0,leg:0,panic:0,fromY:290};
@@ -503,9 +503,11 @@ function updateGame(dt){
   if(G.holding&&!P.air)G.charge=Math.min(1,G.charge+dt/1.0);
   if(P.air){
    const py=P.y;P.vy+=(P.panic?1100:1500)*dt;P.x+=P.vx*dt;P.y+=P.vy*dt;
-   if(P.vy>0&&!P.panic)for(const pl of G.plats){if(py<=pl.y+.5&&P.y>=pl.y&&P.x>=pl.x-8&&P.x<=pl.x+pl.w+8){land(pl);break}}
+   // 착지 판정: 발 한쪽 끝이 타일 끝선에 걸치기만 해도 인정 (발 반폭 약 12 → 여유 11)
+   //          발이 타일 윗면보다 살짝(10 이내) 내려가 있어도 끝선에 닿으면 올려 준다
+   if(P.vy>0&&!P.panic)for(const pl of G.plats){if(py<=pl.y+10&&P.y>=pl.y&&P.x>=pl.x-LANDM&&P.x<=pl.x+pl.w+LANDM){land(pl);break}}
    // 앞에 남은 모든 발판보다 아래로 내려갔을 때만 '으아~' (공중 오작동 수정)
-   if(P.air&&!P.panic&&P.vy>0&&!G.plats.some(pl=>pl.x+pl.w+8>=P.x&&P.y<=pl.y+2)){P.panic=G.t;P.vy=-330;P.vx*=.25;bgm(false);sfx('fall')}
+   if(P.air&&!P.panic&&P.vy>0&&!G.plats.some(pl=>pl.x+pl.w+LANDM>=P.x&&P.y<=pl.y+10)){P.panic=G.t;P.vy=-330;P.vx*=.25;bgm(false);sfx('fall')}
    if(P.y>GH+260)gameOver();
   }
   for(const s of G.stars)if(!s.got&&Math.hypot(s.x-P.x,s.y-(P.y-55))<40){s.got=true;G.score+=5;sfx('star');G.stars_++;burst(s.x,s.y,STARC[s.c]);addText(s.x,s.y-10,'+5',STARC[s.c])}
