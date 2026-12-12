@@ -597,7 +597,7 @@ async function init(){
  for(const[k,n,optional,ic]of CATDEF){
   let o;if(k==='hairColor')o=HAIRC;else if(k==='skin')o=SKIN.map(s=>[s[0],s[1]]);else o=L(k);
   if(!o.length)continue;
-  if(optional&&k!=='hairColor')o=[['none',k==='shoes'?'맨발':k==='hat'?'없음':'기본'],...o];
+  if(optional&&k!=='hairColor')o=[['none',k==='shoes'?'맨발':(k==='hat'||k==='acc')?'없음':'기본'],...o];
   CATS.push({k,n,o,ic});
  }
  const saved=LS.get('cfg',{});
