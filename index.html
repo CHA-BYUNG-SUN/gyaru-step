@@ -506,7 +506,7 @@ async function fetchCloudRank(){
  try{const r=await fetch(`${FS_BASE}:runQuery?key=${FS_KEY}`,{method:'POST',headers:{'Content-Type':'application/json'},
    body:JSON.stringify({structuredQuery:{from:[{collectionId:'rank'}],orderBy:[{field:{fieldPath:'s'},direction:'DESCENDING'}],limit:50}})});
   if(!r.ok)throw 0;const j=await r.json();
-  cloudRank=j.filter(x=>x.document).map(x=>{const f=x.document.fields||{};return{n:String(fromFS(f.n)||'').slice(0,20),s:+fromFS(f.s)||0,cfg:cleanCfg(fromFS(f.cfg)),d:String(fromFS(f.d)||'').slice(0,10)}}).filter(x=>x.n&&x.s>0);
+  cloudRank=j.filter(x=>x.document).map(x=>{const f=x.document.fields||{};return{n:String(fromFS(f.n)||'').slice(0,20),s:+fromFS(f.s)||0,cfg:cleanCfg(fromFS(f.cfg)),d:String(fromFS(f.d)||'').slice(0,10)}}).filter(x=>x.n&&x.s>0&&!x.n.startsWith('__'));
   return cloudRank}catch(e){return null}}
 async function submitCloud(n,sc,cfg,d){
  const id=rankId(n);if(!id)return false;
