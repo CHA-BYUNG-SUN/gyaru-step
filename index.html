@@ -260,13 +260,12 @@ function drawArms(c,g,pose,wf,t){
  let arms;
  if(pose==='jump')arms=[[-sx,-55,-21,-62,-25,-74],[sx,-55,21,-62,25,-74]];
  else if(pose==='charge')arms=[[-sx,-55,-18,-46,-16,-36],[sx,-55,18,-46,16,-36]];
- else{const w=Math.sin(t*3)*2;arms=[[-sx,-55,-17,-46,-18,-36],[sx,-55,21,-48,27+w*.3,-60+w]]}
+ else{const w=Math.sin(t*3)*2;arms=[[-sx,-55,-17,-46,-18,-36],[sx,-55,18,-46,20,-37+w*.3]]}
  for(const[a,b,ex,ey,hx,hy]of arms){
   c.strokeStyle=g.skin;c.lineWidth=4.8;c.beginPath();c.moveTo(a,b);c.lineTo(ex,ey);c.lineTo(hx,hy);c.stroke();
   if(sl){c.strokeStyle=sl;c.lineWidth=6;c.beginPath();c.moveTo(a,b);c.lineTo(g.outfit==='jersey'?ex:a+(ex-a)*.5,g.outfit==='jersey'?ey:b+(ey-b)*.5);if(g.outfit==='jersey')c.lineTo(hx+(ex-hx)*.25,hy+(ey-hy)*.25);c.stroke()}
   c.fillStyle=g.skin;ell(c,hx,hy,3.2,3.2);c.fill();
-  if(pose==='stand'&&a>0){c.strokeStyle=g.skin;c.lineWidth=2.2;line(c,hx-1,hy-2,hx-3,hy-8);line(c,hx+1,hy-2,hx+3,hy-8);
-   c.fillStyle='#ff3d9a';ell(c,hx-3,hy-8.3,1.1,1.1);c.fill();ell(c,hx+3,hy-8.3,1.1,1.1);c.fill()}
+  if(pose==='stand'&&a>0){c.fillStyle='#ff3d9a';heart(c,hx+4,hy+1,5);c.fill();c.fillStyle='rgba(255,255,255,.7)';ell(c,hx+2.5,hy-1,1.2,.9);c.fill()}
  }
  if(g.outfit==='leopard'||g.outfit==='party'){c.fillStyle='#ffc83d';ell(c,-17,-38,2.4,1.4);c.fill()}
 }
