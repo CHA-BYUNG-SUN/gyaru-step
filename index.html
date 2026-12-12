@@ -98,10 +98,11 @@ h2{margin:0 0 8px;font-size:21px;color:var(--pink);font-weight:400}
 .stamp.got{background:#ff8cc0;color:#fff;border:2px solid #ff8cc0}
 .stamp i{font-style:normal;font-size:18px}
 #gcv{width:100%;display:block;border-radius:22px;touch-action:none;user-select:none;-webkit-user-select:none;border:5px solid #fff;box-shadow:0 0 0 3px #ffb6d3}
-#jump{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px 0 0;width:100%;height:clamp(84px,13vh,120px);border-radius:999px;border:6px solid #fff;font:inherit;font-size:34px;color:#fff;cursor:pointer;letter-spacing:2px;
+#jump{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px 0 0;width:100%;height:clamp(110px,19vh,180px);border-radius:999px;border:6px solid #fff;font:inherit;font-size:34px;color:#fff;cursor:pointer;letter-spacing:2px;
  background:radial-gradient(circle at 35% 30%,#ffd6e8,#ff8cc0 60%,#f25f9f);box-shadow:0 7px 0 #d94c8a,0 0 0 4px #ffb6d3;touch-action:none;user-select:none;-webkit-user-select:none;text-shadow:0 2px 0 #e0508f}
 #jump.hold{transform:translateY(5px) scale(.96);box-shadow:0 2px 0 #d94c8a,0 0 0 4px #ffd36b,0 0 30px #ffd36b}
-.hint{text-align:center;color:#e0609a;font-size:14px;margin-top:6px}
+.hint{text-align:center;color:#e0609a;font-size:12px;margin:10px 0 0;opacity:.85}
+body.gameMode{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 body.gameMode main{padding:8px 10px calc(10px + env(safe-area-inset-bottom))}
 footer{display:none}
 @media (pointer:coarse){.hint .kb{display:none}}
@@ -156,6 +157,7 @@ footer{text-align:center;font-size:14px;color:#e0609a;padding:10px 0 26px}
    <p style="margin:0 0 12px;font-size:14px;color:#c07a9a">이름마다 가장 높은 점수로 줄을 세워요. (이 폰에서 한 기록)</p>
    <div id="rankList"></div>
    <button class="btn gold" id="goGame" style="width:100%;margin-top:6px">🎮 도전하러 가기</button>
+   <p class="hint">🎮 게임 방법: 길게 누르면 멀리 · 짧게 누르면 조금 · 공중에서 한 번 더 누르면 이단 점프 <span class="kb">(PC는 스페이스바)</span></p>
    <p style="text-align:center;font-size:13px;color:#e0609a;margin:14px 0 0">만든이: 꼬순이와 아순이 ♡</p>
   </div>
  </section>
@@ -163,7 +165,6 @@ footer{text-align:center;font-size:14px;color:#e0609a;padding:10px 0 26px}
  <section id="game">
   <canvas id="gcv"></canvas>
    <button id="jump">JUMP <span>♡</span></button>
-  <div class="hint">길게=멀리 · 짧게=조금 · 공중에서 한 번 더=이단 점프! <span class="kb">(스페이스바도 돼요)</span></div>
  </section>
 </main>
 <footer>만든이: 꼬순이와 아순이 ♡</footer>
@@ -652,7 +653,7 @@ function renderGame(){
  const r=gcv.getBoundingClientRect(),d=window.devicePixelRatio||1;
  // 화면 아래 점프 버튼 자리만 남기고 게임 화면을 최대한 크게
  const vh=(window.visualViewport?visualViewport.height:window.innerHeight);
- const btnH=$('#jump').offsetHeight+$('.hint').offsetHeight+34;
+ const btnH=$('#jump').offsetHeight+30;
  const cssW=r.width,cssH=Math.max(280,Math.round(vh-r.top-window.scrollY+window.scrollY-btnH));
  if(gcv.style.height!==cssH+'px')gcv.style.height=cssH+'px';
  if(gcv.width!==Math.round(cssW*d)||gcv.height!==Math.round(cssH*d)){gcv.width=Math.round(cssW*d);gcv.height=Math.round(cssH*d)}
