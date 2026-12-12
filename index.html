@@ -502,12 +502,12 @@ function drawHead(c,g,H,M,P,o,t){
  drawHat(c,g);
 }
 function drawEye(c,x,s,g,M,st){
- const y=-75;
+ const y=-73;
  if(st!=='open'){c.strokeStyle=EYE;c.lineWidth=2.6;c.beginPath();
   if(st==='smile'){c.moveTo(x-7,-72);c.quadraticCurveTo(x,-81,x+7,-72)}else{c.moveTo(x-7,-74);c.quadraticCurveTo(x,-70,x+7,-74)}
   c.stroke();c.lineWidth=1.6;line(c,x+s*6.5,-73.5,x+s*9.5,-76);return}
- const et=g.eyes;let rx=8,ry=9.8,rot=0;
- if(et==='cat'){ry=8.4;rot=-.22*s}else if(et==='tare'){ry=9;rot=.18*s}else if(et==='sparkle'||et==='glossy'){rx=8.6;ry=10.4}
+ const et=g.eyes;let rx=6.4,ry=7.4,rot=0;
+ if(et==='cat'){ry=6.4;rot=-.22*s}else if(et==='tare'){ry=6.9;rot=.18*s}else if(et==='sparkle'||et==='glossy'){rx=6.8;ry=7.9}
  c.save();c.translate(x,y);c.rotate(rot);
  ell(c,0,0,rx,ry);c.fillStyle='#fff';c.fill();
  c.save();ell(c,0,0,rx,ry);c.clip();
